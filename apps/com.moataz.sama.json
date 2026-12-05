@@ -1,11 +1,11 @@
 {
   "package": "com.moataz.sama",
   "name": "Ghaim",
-  "versionName": "3.5",
-  "versionCode": 26,
+  "versionName": "3.6",
+  "versionCode": 27,
   "minAndroid": "7.0 (API 24)",
-  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/ghaim-v3.5/ghaim-v3.5.apk",
-  "sha256": "7826d30e9b31abe40582dbe8827158e5f2587e963c856d1de9e4c4da71670fcd",
-  "changelog": "فحص التحديث بقى كل ٥ دقايق، وإصلاح زرار تجربة الإشعار.",
+  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/ghaim-v3.6/ghaim-v3.6.apk",
+  "sha256": "ddf8ac614adc91855d72a68609900f3e87e086670d10deb53d4abca32a525c1c",
+  "changelog": "إصلاح ظهور الإشعار على شاومي: أيقونة صغيرة سليمة وقناة بأولوية عالية.",
   "apkSize": 176964
 }
