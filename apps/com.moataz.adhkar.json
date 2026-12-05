@@ -1,1 +1,11 @@
-{"package":"com.moataz.adhkar","name":"Adhkar","versionName":"0.44","versionCode":45,"minAndroid":"7.0 (API 24)","apkUrl":"https://github.com/Moataz111195/moataz-apps/releases/download/adhkar-v0.44/adhkar-v0.44.apk","apkSize":4471177,"sha256":"69498728cfc0e4fd0b72b8f2555f01ca8dd3598fdc29f4757747177d3cfba43f","changelog":"إصلاح تجميد الإعدادات عند الضغط على سطر التحديث، وسطر التحديث بقى يعرض النسبة والإلغاء، وكارت متابعة القراءة بقى يقول وصلت لحد فين."}
+{
+  "package": "com.moataz.adhkar",
+  "name": "Adhkar",
+  "versionName": "0.45",
+  "versionCode": 46,
+  "minAndroid": "7.0 (API 24)",
+  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/adhkar-v0.45/adhkar-v0.45.apk",
+  "apkSize": 4471177,
+  "sha256": "6e2f04b82a5dc759e4692a1ea3954ff36c7583de9902ca54e69bf8b7bd0842ba",
+  "changelog": "سطر تحديث فيه رقم الإصدار والحجم، وفحص تلقائي عند فتح التطبيق، وشريط تنبيه على الشاشة الرئيسية، وسطر جاري فتح المثبت."
+}
