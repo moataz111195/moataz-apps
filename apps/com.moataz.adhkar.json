@@ -1,11 +1,11 @@
 {
   "package": "com.moataz.adhkar",
   "name": "Adhkar",
-  "versionName": "0.46",
-  "versionCode": 47,
+  "versionName": "0.47",
+  "versionCode": 48,
   "minAndroid": "7.0 (API 24)",
-  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/adhkar-v0.46/adhkar-v0.46.apk",
-  "apkSize": 4471177,
-  "sha256": "09415681fe824314b9b0785bacc4b0c4f045c954ad31467dc36532efb7a45605",
-  "changelog": "سحب للتحديث في صفحة الصلاة بيقرا الموقع ويجدد المواقيت، والشريط بقى فوق العنوان، واسم المكان بقى اسم بلد مش إحداثيات."
+  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/adhkar-v0.47/adhkar-v0.47.apk",
+  "apkSize": 4491657,
+  "sha256": "873c652e18f665069c14e286ffbe78014dda6bf2cf119c2ad1e5fc13ae1a43c5",
+  "changelog": "محرك جديد لحساب مواقيت الصلاة أدق، ومعالجة أوقات خطوط العرض العالية، والمواقيت نفسها زي ما هي."
 }
