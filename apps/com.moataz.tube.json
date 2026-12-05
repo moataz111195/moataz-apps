@@ -1,1 +1,11 @@
-{"package":"com.moataz.tube","name":"MTube","versionName":"1.0.12","versionCode":13,"minAndroid":"7.0 (API 24)","apkUrl":"https://github.com/Moataz111195/moataz-apps/releases/download/mtube-v1.0.12/mtube.apk","sha256":"2f37641c2dc92ccd21fb07e9e94f96f4be75eb18c885c7251e116b764885c055","changelog":"قسم «التحديث» في أول الإعدادات مع زر تحقق وسطر حالة، والإصدار بقى يعرض الاسم والكود."}
+{
+  "package": "com.moataz.tube",
+  "name": "MTube",
+  "versionName": "1.0.15",
+  "versionCode": 16,
+  "minAndroid": "7.0 (API 24)",
+  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/mtube-v1.0.15/mtube-v1.0.15.apk",
+  "sha256": "aded4d542dc33be61780fd0e46d4a9bc3ebadd1ec7f1a1a255d50a6a5a4511e3",
+  "changelog": "تنبيهات القنوات: إشعار لما قناة مشترك فيها تنزّل فيديو، من غير حساب.",
+  "apkSize": 18779852
+}
