@@ -1,1 +1,11 @@
-{"package":"com.moataz.goldfx","name":"Ibreez","versionName":"5.8","versionCode":49,"minAndroid":"7.0 (API 24)","apkUrl":"https://github.com/Moataz111195/moataz-apps/releases/download/ibreez-v5.8/ibreez.apk","sha256":"3fd06120fe73b56f3b1008955f154657a46231ea2be62f7e3fdb772b814ed0e1","changelog":"قسم «التحديث» في الإعدادات مع زر تحقق وسطر حالة وسطر الإصدار الحالي."}
+{
+  "package": "com.moataz.goldfx",
+  "name": "Ibreez",
+  "versionName": "6.0",
+  "versionCode": 51,
+  "minAndroid": "7.0 (API 24)",
+  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/ibreez-v6.0/ibreez-v6.0.apk",
+  "sha256": "6c6d707a508be64ab2276da2336eccb4189f187552357d453950c1e296c6f819",
+  "changelog": "كل لوجوهات البنوك بقت جوه التطبيق ومفيش صف فاضي، والتطبيق بقى أصغر.",
+  "apkSize": 218991
+}
