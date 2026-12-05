@@ -1,11 +1,11 @@
 {
   "package": "com.moataz.adhkar",
   "name": "Adhkar",
-  "versionName": "0.48",
-  "versionCode": 49,
+  "versionName": "0.49",
+  "versionCode": 50,
   "minAndroid": "7.0 (API 24)",
-  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/adhkar-v0.48/adhkar-v0.48.apk",
-  "apkSize": 4491657,
-  "sha256": "e6f7ea5a352aa328e750fd6f07555c37173ca39c42ce8e11df9ccb62c194d7b6",
-  "changelog": "المواقيت مطابقة تمامًا للنسخة اللي قبلها، ومحرك جديد بيغطي حالة خطوط العرض العالية اللي كان الوقت فيها فاضي."
+  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/adhkar-v0.49/adhkar-v0.49.apk",
+  "apkSize": 4569766,
+  "sha256": "e26f1816ce671461793d478f8a3290e61f0ed156091b93787c434e773ff23a55",
+  "changelog": "ويدجت على الشاشة الرئيسية بالصلاة القادمة والعد التنازلي."
 }
