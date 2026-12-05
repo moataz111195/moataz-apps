@@ -1,11 +1,11 @@
 {
   "package": "com.moataz.adhkar",
   "name": "Adhkar",
-  "versionName": "0.47",
-  "versionCode": 48,
+  "versionName": "0.48",
+  "versionCode": 49,
   "minAndroid": "7.0 (API 24)",
-  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/adhkar-v0.47/adhkar-v0.47.apk",
+  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/adhkar-v0.48/adhkar-v0.48.apk",
   "apkSize": 4491657,
-  "sha256": "873c652e18f665069c14e286ffbe78014dda6bf2cf119c2ad1e5fc13ae1a43c5",
-  "changelog": "محرك جديد لحساب مواقيت الصلاة أدق، ومعالجة أوقات خطوط العرض العالية، والمواقيت نفسها زي ما هي."
+  "sha256": "e6f7ea5a352aa328e750fd6f07555c37173ca39c42ce8e11df9ccb62c194d7b6",
+  "changelog": "المواقيت مطابقة تمامًا للنسخة اللي قبلها، ومحرك جديد بيغطي حالة خطوط العرض العالية اللي كان الوقت فيها فاضي."
 }
