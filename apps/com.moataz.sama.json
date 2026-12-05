@@ -1,1 +1,11 @@
-{"package":"com.moataz.sama","name":"Ghaim","versionName":"3.0","versionCode":21,"minAndroid":"7.0 (API 24)","apkUrl":"https://github.com/Moataz111195/moataz-apps/releases/download/ghaim-v3.0/ghaim.apk","sha256":"afb1d36bec3129479de6595008fea60a35a5ed86ed355bdd050ac5177e25b486","changelog":"كارت «التحديث» في أول الإعدادات مع زر تحقق وسطر حالة وسطر الإصدار الحالي."}
+{
+  "package": "com.moataz.sama",
+  "name": "Ghaim",
+  "versionName": "3.3",
+  "versionCode": 24,
+  "minAndroid": "7.0 (API 24)",
+  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/ghaim-v3.3/ghaim-v3.3.apk",
+  "sha256": "4c7b1b4960c6f6c1e2931aaf6fbe6ffe54705bc1479a8576458d273bfaca41a3",
+  "changelog": "تنبيهات طقس: مطر وحر وبرد ورياح، مع إشعار بيوصل والتطبيق مقفول.",
+  "apkSize": 176964
+}
