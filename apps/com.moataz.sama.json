@@ -1,11 +1,11 @@
 {
   "package": "com.moataz.sama",
   "name": "Ghaim",
-  "versionName": "3.4",
-  "versionCode": 25,
+  "versionName": "3.5",
+  "versionCode": 26,
   "minAndroid": "7.0 (API 24)",
-  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/ghaim-v3.4/ghaim-v3.4.apk",
-  "sha256": "9900f942582e732f0f1705d5c9510ee13f4daa8c5e2ad5663fb71dc24c184068",
-  "changelog": "إصلاح زرار تجربة الإشعار، وبقى يقولك سبب الفشل لو حصل.",
+  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/ghaim-v3.5/ghaim-v3.5.apk",
+  "sha256": "7826d30e9b31abe40582dbe8827158e5f2587e963c856d1de9e4c4da71670fcd",
+  "changelog": "فحص التحديث بقى كل ٥ دقايق، وإصلاح زرار تجربة الإشعار.",
   "apkSize": 176964
 }
