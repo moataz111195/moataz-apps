@@ -1,11 +1,11 @@
 {
   "package": "com.moataz.sama",
   "name": "Ghaim",
-  "versionName": "3.3",
-  "versionCode": 24,
+  "versionName": "3.4",
+  "versionCode": 25,
   "minAndroid": "7.0 (API 24)",
-  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/ghaim-v3.3/ghaim-v3.3.apk",
-  "sha256": "4c7b1b4960c6f6c1e2931aaf6fbe6ffe54705bc1479a8576458d273bfaca41a3",
-  "changelog": "تنبيهات طقس: مطر وحر وبرد ورياح، مع إشعار بيوصل والتطبيق مقفول.",
+  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/ghaim-v3.4/ghaim-v3.4.apk",
+  "sha256": "9900f942582e732f0f1705d5c9510ee13f4daa8c5e2ad5663fb71dc24c184068",
+  "changelog": "إصلاح زرار تجربة الإشعار، وبقى يقولك سبب الفشل لو حصل.",
   "apkSize": 176964
 }
