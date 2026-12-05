@@ -1,11 +1,11 @@
 {
   "package": "com.moataz.goldfx",
   "name": "Ibreez",
-  "versionName": "6.0",
-  "versionCode": 51,
+  "versionName": "6.2",
+  "versionCode": 53,
   "minAndroid": "7.0 (API 24)",
-  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/ibreez-v6.0/ibreez-v6.0.apk",
-  "sha256": "6c6d707a508be64ab2276da2336eccb4189f187552357d453950c1e296c6f819",
-  "changelog": "كل لوجوهات البنوك بقت جوه التطبيق ومفيش صف فاضي، والتطبيق بقى أصغر.",
-  "apkSize": 218991
+  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/ibreez-v6.2/ibreez-v6.2.apk",
+  "sha256": "a9c682664b2fa23d6055711fa9c1b9bea55ae75864996009d9ad5e8f0a923069",
+  "changelog": "سجل أسعار وشارت لآخر ٣٠ يوم في تاب الذهب وتاب العملات.",
+  "apkSize": 223087
 }
