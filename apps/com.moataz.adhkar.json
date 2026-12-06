@@ -1,11 +1,11 @@
 {
   "package": "com.moataz.adhkar",
   "name": "Adhkar",
-  "versionName": "0.54",
-  "versionCode": 55,
+  "versionName": "0.55",
+  "versionCode": 56,
   "minAndroid": "7.0 (API 24)",
-  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/adhkar-v0.54/adhkar-v0.54.apk",
-  "apkSize": 4672227,
-  "sha256": "3f8137ac42f5ad665c5be577f38e90c664d186b921c3bafddacf52f6456be20a",
-  "changelog": "إصلاح انهيار التطبيق عند الفتح اللي حصل في 0.53. تذكير الصلاة على النبي بقى يجي في ميعاده ومش بيتصفّر كل مرة تفتح التطبيق، وبانر التحديث بيظهر لوحده أول ما تفتح التطبيق، وبيوصلك إشعار من بره لما يبقى فيه إصدار جديد."
+  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/adhkar-v0.55/adhkar-v0.55.apk",
+  "apkSize": 4557378,
+  "sha256": "912f327433342c5d33ac8a43f345608ca6f1afdb6ba6c86b46c39b64f61019eb",
+  "changelog": "بانر التحديث بقى مايظهرش للإصدار اللي متثبت ومش بيطلع مرتين، واسم التطبيق بقى ظاهر في شاشة التثبيت بدل Unknown. تذكير الصلاة على النبي ميعاده ثابت مهما فتحت التطبيق، وانهيار 0.53 اتصلّح."
 }
