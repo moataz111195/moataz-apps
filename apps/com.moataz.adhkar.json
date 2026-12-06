@@ -4,8 +4,8 @@
   "versionName": "0.58",
   "versionCode": 59,
   "minAndroid": "7.0 (API 24)",
-  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/adhkar-v0.58/2-adhkar-v0.58.apk",
-  "apkSize": 4680453,
-  "sha256": "beaf06e1b8842a37d0ffd4fabe37d42a70210313b74b46a6528c42b0e8e3bb7a",
+  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/adhkar-v0.58/1-adhkar-v0.58b.apk",
+  "apkSize": 4631301,
+  "sha256": "288c72680adcc8de6cdb538d505a928387ac1d0ca71dc9bbbd87bed66ac47fde",
   "changelog": "إصلاح تكرار صوت الصلاة على النبي ﷺ: الملف الصوتي كان فيه الجملة مرتين، والإشعار كان بيشغّل نفس الملف مع خدمة الصوت. دلوقتي صوت واحد بس، مرة واحدة."
 }
