@@ -1,11 +1,11 @@
 {
   "package": "com.moataz.adhkar",
   "name": "Adhkar",
-  "versionName": "0.61",
-  "versionCode": 62,
+  "versionName": "0.62",
+  "versionCode": 63,
   "minAndroid": "7.0 (API 24)",
-  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/adhkar-v0.61/1-adhkar-v0.61.apk",
-  "apkSize": 4631301,
-  "sha256": "1635f391800dedf44acd822933762eba7cc8e854ef76deb85b0c678f93fdb326",
-  "changelog": "صوت الصلاة على النبي بقى بيطلع على صوت المنبّه، يعني الوضع الصامت مش بيكتمه. زرار التجربة بقى بيعمل حاجتين: إشعار فورًا، ومنبه بعد دقيقة."
+  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/adhkar-v0.62/1-adhkar-v0.62.apk",
+  "apkSize": 4635455,
+  "sha256": "b2b066920be9295cca1bf34bce0a12f9321927674d9d8c06955e407be99937f6",
+  "changelog": "صوت الصلاة على النبي بقى بيطلع على صوت المنبّه نفسه، يعني الوضع الصامت مش بيكتمه. الإشعار بقى من غير صوت خالص، وتحت زرار التجربة بقى فيه سطر بيوضّح نتيجة آخر محاولة (وقت التشغيل ومستوى صوت المنبّه، أو سبب الفشل)."
 }
