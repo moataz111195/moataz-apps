@@ -1,11 +1,11 @@
 {
   "package": "com.moataz.adhkar",
   "name": "Adhkar",
-  "versionName": "0.56",
-  "versionCode": 57,
+  "versionName": "0.57",
+  "versionCode": 58,
   "minAndroid": "7.0 (API 24)",
-  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/adhkar-v0.56/4-adhkar-v0.56.apk",
+  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/adhkar-v0.57/1-adhkar-v0.57.apk",
   "apkSize": 4578053,
-  "sha256": "d49d51c0f00c699476694921c28af2906dd459b95baebd18170f5a6f79fc62af",
-  "changelog": "تصليح مشكلة «التطبيق غير مثبت» وقت التحديث من داخل التطبيق: الحزمة بقت زي 0.54 بالظبط. وبانر التحديث مابيظهرش للإصدار المتثبت ومابيتكررش."
+  "sha256": "872a3141fbaf61aa70a344988713b743c8b7e1d027cab07a119fdf92aa47c65e",
+  "changelog": "تنبيه الصلاة على النبي بقى إشعار واحد بدل اتنين: كان بيطلع إشعار التذكير وإشعار خدمة الصوت بنفس النص، ودلوقتي بقى معرّف واحد فأي تكرار بيستبدل نفسه."
 }
