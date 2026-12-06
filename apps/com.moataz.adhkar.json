@@ -1,11 +1,11 @@
 {
   "package": "com.moataz.adhkar",
   "name": "Adhkar",
-  "versionName": "0.59",
-  "versionCode": 60,
+  "versionName": "0.60",
+  "versionCode": 61,
   "minAndroid": "7.0 (API 24)",
-  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/adhkar-v0.59/1-adhkar-v0.59.apk",
+  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/adhkar-v0.60/1-adhkar-v0.60.apk",
   "apkSize": 4631301,
-  "sha256": "921d68d07ee3fdd0bfd2f556341a3000e98bfe5de01d341af27ad433d744af89",
-  "changelog": "صوت الصلاة على النبي بقى مرة واحدة، ولو التنزيل أو فتح المثبت وقف بيظهر سطر خطأ واضح بدل ما يفضل معلّق."
+  "sha256": "0176a39d17f48fb0b4b013a48f173c46151dda38f0c5690cfbd1ad564eb04a9f",
+  "changelog": "دعاء اليوم بقى فيه أوقات متعددة، وكل وقت بيجيب إشعار لوحده بنص مختلف، وإشعار دعاء اليوم بيظهر على شاشة القفل. الصلاة على النبي فيها اختيار «دقيقة (تجربة)» للتجربة السريعة، والتذكير بيعيد جدولة نفسه."
 }
