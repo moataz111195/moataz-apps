@@ -1,12 +1,12 @@
 {
   "package": "com.moataz.adhkar",
   "name": "Adhkar",
-  "versionName": "0.63",
-  "versionCode": 64,
+  "versionName": "0.64",
+  "versionCode": 65,
   "minAndroid": "7.0 (API 24)",
-  "apkUrl": "https://raw.githubusercontent.com/Moataz111195/moataz-apps/main/1-adhkar-v0.63.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@main/1-adhkar-v0.63.apk",
+  "apkUrl": "https://raw.githubusercontent.com/Moataz111195/moataz-apps/main/2-adhkar-v0.64.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@b5b7ec05f4b7e145eb0d8f6fe97d218aeeb11e3d/2-adhkar-v0.64.apk",
   "apkSize": 4639551,
-  "sha256": "7419b8b8a53591dabaf362c48a023c8c0c39ea7db51820ee4aeb89822b1f43ed",
-  "changelog": "لو التحديث فشل، سطر الخطأ بقى يقول السبب: السيرفر اللي جرّب عليه ورقم المحاولة ونوع المشكلة. التنزيل بقى بيكمّل من مكانه لو الاتصال اتقطع، وبيجرب تاني لوحده. والتحديث بقى بينزّل من نفس المكان اللي بيتقرأ منه الفيد (raw.githubusercontent.com) وبديل jsDelivr، فمش بيتعلق على سيرفر الريليز."
+  "sha256": "ab06b5a0ba4daba4ca04c45e04b1c810c63b5382971eb835693264c81b0eb7f8",
+  "changelog": "التحديث: المهلة بقت على أساس آخر بايت وصل من التنزيل، مش ٢٠ ثانية من أول التنزيل، فالتحديث مش بيتلغى على النت البطيء. وتذكير الصلاة على النبي بقى بيتكرر كل دقيقة فعلاً بمنبّه نظام مبيأجّلهوش وضع التوفير (هتلاقي أيقونة منبّه في شريط الحالة وقت التذكير)."
 }
