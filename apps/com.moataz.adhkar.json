@@ -1,11 +1,11 @@
 {
   "package": "com.moataz.adhkar",
   "name": "Adhkar",
-  "versionName": "0.52",
-  "versionCode": 53,
+  "versionName": "0.53",
+  "versionCode": 54,
   "minAndroid": "7.0 (API 24)",
-  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/adhkar-v0.52/adhkar-v0.52.apk",
+  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/adhkar-v0.53/adhkar-v0.53.apk",
   "apkSize": 4672227,
-  "sha256": "34a3b1b6d4dfd84f11853b5040134bdaaf3c2020f6ce5ee5b4b07c61ab136483",
-  "changelog": "إشعار دعاء اليوم، وودجت الصلاة القادمة مع عدّاد تنازلي."
+  "sha256": "9cf27509010cfaec6b8defed678a86c2fd7280f17ae7c823da576cb764b8c1ba",
+  "changelog": "إصلاح تذكير الصلاة على النبي: التنبيه مبقاش يتصفّر كل مرة تفتح التطبيق وبقى يجي في ميعاده. وبانر التحديث بقى يظهر لوحده أول ما تفتح التطبيق، وكمان بيوصلك إشعار من بره لما يبقى فيه إصدار جديد."
 }
