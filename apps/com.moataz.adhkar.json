@@ -1,12 +1,12 @@
 {
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
- "versionName": "0.65",
- "versionCode": 66,
+ "versionName": "0.66d",
+ "versionCode": 70,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://raw.githubusercontent.com/Moataz111195/moataz-apps/main/3-adhkar-v0.65.apk",
- "apkMirror": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@86c3258b56ed3f927a1c1d0c6b4346b9527d6725/3-adhkar-v0.65.apk",
+ "apkUrl": "https://raw.githubusercontent.com/Moataz111195/moataz-apps/main/2-adhkar-v0.66d.apk",
+ "apkMirror": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@642adf5900b9d6256863191186bec189c122d9ac/2-adhkar-v0.66d.apk",
  "apkSize": 4639551,
- "sha256": "788d9ec80ab8e159d2fbab798b822f894b30a393f25a118e93713f34eac92847",
- "changelog": "فحص التحديثات بقى بيطلّع سطر نتيجة في كل حالة (أنت على آخر إصدار، فيه إصدار أحدث، أو سبب الفشل). وتذكير الصلاة على النبي بقى بيسجّل في الإعدادات كل مرة المنبّه يشتغل وكل مرة بيتضبط التالي، وإعادة الضبط بتحصل قبل تشغيل الصوت."
+ "sha256": "d57976cfe067a56b6382b4e7c8b7e3e4bb73f59a0d2b63b956b7bb7b5c866b8a",
+ "changelog": "إصلاح مشكلة التحديث من جذورها: التطبيق بينزّل الملف من الأول كل مرة، ويتحقق من بصمة الملف اللي نزل قبل ما يفتح المثبت، فلو التنزيل فشل أو الملف ناقص مش بيفتح مثبت خالص. ورسالة الخطأ بقت بتوضح السبب الحقيقي مرة واحدة."
 }
