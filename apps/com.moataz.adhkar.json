@@ -1,11 +1,11 @@
 {
   "package": "com.moataz.adhkar",
   "name": "Adhkar",
-  "versionName": "0.60",
-  "versionCode": 61,
+  "versionName": "0.61",
+  "versionCode": 62,
   "minAndroid": "7.0 (API 24)",
-  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/adhkar-v0.60/1-adhkar-v0.60.apk",
+  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/adhkar-v0.61/1-adhkar-v0.61.apk",
   "apkSize": 4631301,
-  "sha256": "0176a39d17f48fb0b4b013a48f173c46151dda38f0c5690cfbd1ad564eb04a9f",
-  "changelog": "دعاء اليوم بقى فيه أوقات متعددة، وكل وقت بيجيب إشعار لوحده بنص مختلف، وإشعار دعاء اليوم بيظهر على شاشة القفل. الصلاة على النبي فيها اختيار «دقيقة (تجربة)» للتجربة السريعة، والتذكير بيعيد جدولة نفسه."
+  "sha256": "1635f391800dedf44acd822933762eba7cc8e854ef76deb85b0c678f93fdb326",
+  "changelog": "صوت الصلاة على النبي بقى بيطلع على صوت المنبّه، يعني الوضع الصامت مش بيكتمه. زرار التجربة بقى بيعمل حاجتين: إشعار فورًا، ومنبه بعد دقيقة."
 }
