@@ -1,12 +1,12 @@
 {
   "package": "com.moataz.adhkar",
   "name": "Adhkar",
-  "versionName": "0.64",
-  "versionCode": 65,
+  "versionName": "0.65",
+  "versionCode": 66,
   "minAndroid": "7.0 (API 24)",
-  "apkUrl": "https://raw.githubusercontent.com/Moataz111195/moataz-apps/main/2-adhkar-v0.64.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@b5b7ec05f4b7e145eb0d8f6fe97d218aeeb11e3d/2-adhkar-v0.64.apk",
+  "apkUrl": "https://raw.githubusercontent.com/Moataz111195/moataz-apps/main/3-adhkar-v0.65.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@86c3258b56ed3f927a1c1d0c6b4346b9527d6725/3-adhkar-v0.65.apk",
   "apkSize": 4639551,
-  "sha256": "ab06b5a0ba4daba4ca04c45e04b1c810c63b5382971eb835693264c81b0eb7f8",
-  "changelog": "التحديث: المهلة بقت على أساس آخر بايت وصل من التنزيل، مش ٢٠ ثانية من أول التنزيل، فالتحديث مش بيتلغى على النت البطيء. وتذكير الصلاة على النبي بقى بيتكرر كل دقيقة فعلاً بمنبّه نظام مبيأجّلهوش وضع التوفير (هتلاقي أيقونة منبّه في شريط الحالة وقت التذكير)."
+  "sha256": "788d9ec80ab8e159d2fbab798b822f894b30a393f25a118e93713f34eac92847",
+  "changelog": "فحص التحديثات بقى بيطلّع سطر نتيجة في كل حالة (أنت على آخر إصدار، فيه إصدار أحدث، أو سبب الفشل). وتذكير الصلاة على النبي بقى بيسجّل في الإعدادات كل مرة المنبّه يشتغل وكل مرة بيتضبط التالي، وإعادة الضبط بتحصل قبل تشغيل الصوت."
 }
