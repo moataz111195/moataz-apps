@@ -1,11 +1,11 @@
 {
   "package": "com.moataz.tube",
   "name": "MTube",
-  "versionName": "1.0.15",
-  "versionCode": 16,
+  "versionName": "2.3.5",
+  "versionCode": 235,
   "minAndroid": "7.0 (API 24)",
-  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/mtube-v1.0.15/mtube-v1.0.15.apk",
-  "sha256": "aded4d542dc33be61780fd0e46d4a9bc3ebadd1ec7f1a1a255d50a6a5a4511e3",
-  "changelog": "تنبيهات القنوات: إشعار لما قناة مشترك فيها تنزّل فيديو، من غير حساب.",
-  "apkSize": 18779852
+  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/mtube-v2.3.5/mtube-v2.3.5.apk",
+  "sha256": "4e8f5fdfd536fcaf4af06089f83ca82ebe372410a3520449ce15cc9f4b3b41a6",
+  "changelog": "التعليقات بتحمّل من غير حساب فبتفتح حتى لو الجلسة اتفصلت، والفيديو بيشتغل بالصوت الأصلي بدل الدبلجة الإنجليزية.",
+  "apkSize": 5433876
 }
