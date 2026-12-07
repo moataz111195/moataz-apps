@@ -1,12 +1,12 @@
 {
   "package": "com.moataz.sama",
   "name": "Ghaim",
-  "versionName": "3.8",
-  "versionCode": 29,
+  "versionName": "3.9",
+  "versionCode": 30,
   "minAndroid": "7.0 (API 24)",
-  "apkUrl": "https://raw.githubusercontent.com/Moataz111195/moataz-apps/main/2-ghaim-v3.8.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@main/2-ghaim-v3.8.apk",
-  "sha256": "a450f8284194e3507d06fe8ef17a8ee64277429ee08f1897ab0797b75e4c4a9f",
+  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/ghaim-v3.9/ghaim-v3.9.apk",
+  "apkMirror": "https://github.com/Moataz111195/moataz-apps/releases/download/ghaim-v3.9/ghaim-v3.9.apk",
+  "sha256": "1d4f760cf1e5ecb3c70463d8f49f7d503e83b0a6566d303e99da424e1e08f183",
   "apkSize": 181094,
-  "changelog": "تنبيه المطر بقى شغال من أول تشغيل، وبيوصلك إشعار واحد لكل حالة مطر. الإشعار بيبان على شاشة القفل. تنبيهات الحر والبرد والرياح مقفولة، وتقدر تشغّلها من الإعدادات."
+  "changelog": "تنبيهات الطقس بقت تتظبط من أول تشغيل، فالمطر والحر والبرد والرياح تشتغل من غير ما تفتح الإعدادات. وأرقام الطقس بتتحدّث فعلاً مع كل تحديث."
 }
