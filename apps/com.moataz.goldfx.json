@@ -4,7 +4,8 @@
   "versionName": "6.3",
   "versionCode": 54,
   "minAndroid": "7.0 (API 24)",
-  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/ibreez-v6.3/ibreez-v6.3.apk",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@153c2853bfaa261b21b0c65a8963875af3ca3d96/3-ibreez-v6.3.apk",
+  "apkMirror": "https://github.com/Moataz111195/moataz-apps/releases/download/ibreez-v6.3/ibreez-v6.3.apk",
   "sha256": "19e28157b8da5e1d28d182cfafcc9b0fb37c189c72d4d858f1b63c6a65ee2402",
   "changelog": "إصلاح التحديث من داخل التطبيق.",
   "apkSize": 223087
