@@ -4,9 +4,9 @@
  "versionName": "0.67",
  "versionCode": 71,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@402811960d62c13e6a3b6e2bd793750390e49e1e/2-adhkar-v0.67.apk",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@d22d490d39446f992a80a3e3db1028fefe9fdb8d/1-adhkar-v0.67.apk",
  "apkMirror": "https://raw.githubusercontent.com/Moataz111195/moataz-apps/main/2-adhkar-v0.66d.apk",
- "apkSize": 10801231,
- "sha256": "29a8ca6e81c054bf8c02c211b17c755aa9bc575c2b2c86aa2717ab2fe54ac756",
- "changelog": "قسم جديد «القراء»: تلاوات محفوظة جوه التطبيق وبتشتغل بدون إنترنت — 4 قراء و5 تلاوات لكل قارئ (الفاتحة، الإخلاص، الفلق، الناس، آية الكرسي)، مع اختيار القارئ وتشغيل/إيقاف وشريط تقدم."
+ "apkSize": 6619215,
+ "sha256": "c42a1ca3319451532228eacb484039336ec6e3d01a4ef7e76d62e00a378cb483",
+ "changelog": "قسم جديد «القراء»: تلاوات محفوظة جوه التطبيق وبتشتغل بدون إنترنت — 4 قراء و5 تلاوات لكل قارئ (الفاتحة، الإخلاص، الفلق، الناس، آية الكرسي)، مع اختيار القارئ وتشغيل/إيقاف وشريط تقدم. نسخة أخف: الصوت اتضغط بجودة مناسبة للكلام فحجم التطبيق نزل من 10.8 لـ6.6 ميجا."
 }
