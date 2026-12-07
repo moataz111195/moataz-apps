@@ -1,11 +1,11 @@
 {
   "package": "com.moataz.tube",
   "name": "MTube",
-  "versionName": "2.3.5",
-  "versionCode": 235,
+  "versionName": "2.3.6",
+  "versionCode": 236,
   "minAndroid": "7.0 (API 24)",
-  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/mtube-v2.3.5/mtube-v2.3.5.apk",
-  "sha256": "313781e05a57305104a20028a3d62bb8af7bc4f2bc6bf595090440065aa74c3f",
-  "changelog": "التعليقات بتحمّل من غير حساب فبتفتح حتى لو الجلسة اتفصلت، والفيديو بيشتغل بالصوت الأصلي بدل الدبلجة الإنجليزية.",
-  "apkSize": 5433876
+  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/mtube-v2.3.6/mtube-v2.3.6.apk",
+  "sha256": "164954729ab60214f26a53cba7ab12bb072f08186257b53fce74804266b67750",
+  "changelog": "لما التطبيق ميقدرش يجيب روابط الفيديو، بقى بيفتحه ويشغّله جوه التطبيق بدل ما يفشل. باقي التطبيق زي ما هو.",
+  "apkSize": 5421393
 }
