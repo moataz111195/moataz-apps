@@ -5,7 +5,7 @@
   "versionCode": 235,
   "minAndroid": "7.0 (API 24)",
   "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/mtube-v2.3.5/mtube-v2.3.5.apk",
-  "sha256": "cacdb861d9a572906d8b497be391de84292e96f438bdc6ead468ebebed924c87",
+  "sha256": "313781e05a57305104a20028a3d62bb8af7bc4f2bc6bf595090440065aa74c3f",
   "changelog": "التعليقات بتحمّل من غير حساب فبتفتح حتى لو الجلسة اتفصلت، والفيديو بيشتغل بالصوت الأصلي بدل الدبلجة الإنجليزية.",
   "apkSize": 5433876
 }
