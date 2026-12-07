@@ -5,7 +5,7 @@
   "versionCode": 236,
   "minAndroid": "7.0 (API 24)",
   "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/mtube-v2.3.6/mtube-v2.3.6.apk",
-  "sha256": "164954729ab60214f26a53cba7ab12bb072f08186257b53fce74804266b67750",
+  "sha256": "fd468d67db7e582dfbe5ae70cfe39f5b9ff5fe20cabfc421fc48353c6abd1ac8",
   "changelog": "لما التطبيق ميقدرش يجيب روابط الفيديو، بقى بيفتحه ويشغّله جوه التطبيق بدل ما يفشل. باقي التطبيق زي ما هو.",
   "apkSize": 5421393
 }
