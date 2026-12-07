@@ -1,12 +1,12 @@
 {
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
- "versionName": "0.66d",
- "versionCode": 70,
+ "versionName": "0.67",
+ "versionCode": 71,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@642adf5900b9d6256863191186bec189c122d9ac/2-adhkar-v0.66d.apk",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@402811960d62c13e6a3b6e2bd793750390e49e1e/2-adhkar-v0.67.apk",
  "apkMirror": "https://raw.githubusercontent.com/Moataz111195/moataz-apps/main/2-adhkar-v0.66d.apk",
- "apkSize": 4639551,
- "sha256": "d57976cfe067a56b6382b4e7c8b7e3e4bb73f59a0d2b63b956b7bb7b5c866b8a",
- "changelog": "إصلاح مشكلة التحديث من جذورها: التطبيق بينزّل الملف من الأول كل مرة، ويتحقق من بصمة الملف اللي نزل قبل ما يفتح المثبت، فلو التنزيل فشل أو الملف ناقص مش بيفتح مثبت خالص. ورسالة الخطأ بقت بتوضح السبب الحقيقي مرة واحدة."
+ "apkSize": 10801231,
+ "sha256": "29a8ca6e81c054bf8c02c211b17c755aa9bc575c2b2c86aa2717ab2fe54ac756",
+ "changelog": "قسم جديد «القراء»: تلاوات محفوظة جوه التطبيق وبتشتغل بدون إنترنت — 4 قراء و5 تلاوات لكل قارئ (الفاتحة، الإخلاص، الفلق، الناس، آية الكرسي)، مع اختيار القارئ وتشغيل/إيقاف وشريط تقدم."
 }
