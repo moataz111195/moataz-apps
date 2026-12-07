@@ -4,7 +4,8 @@
   "versionName": "2.3.6",
   "versionCode": 236,
   "minAndroid": "7.0 (API 24)",
-  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/mtube-v2.3.6/mtube-v2.3.6.apk",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@2c5d9e87f83a724e641b2e31146eb0c58e10d855/1-mtube-v2.3.6.apk",
+  "apkMirror": "https://github.com/Moataz111195/moataz-apps/releases/download/mtube-v2.3.6/mtube-v2.3.6.apk",
   "sha256": "fd468d67db7e582dfbe5ae70cfe39f5b9ff5fe20cabfc421fc48353c6abd1ac8",
   "changelog": "لما التطبيق ميقدرش يجيب روابط الفيديو، بقى بيفتحه ويشغّله جوه التطبيق بدل ما يفشل. باقي التطبيق زي ما هو.",
   "apkSize": 5421393
