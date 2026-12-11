@@ -1,16 +1,16 @@
 {
- "package": "com.moataz.adhkar",
- "name": "Adhkar",
- "versionName": "2.12",
- "versionCode": 262,
- "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.12/adhkar-v2.12.apk",
- "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.12/adhkar-v2.12.apk",
- "apkSize": 9104195,
- "sha256": "ee5eae59572c036042bc435db981b6d454b6308e8433149b10fd6e8a3dee55c5",
- "changelog": "شاشة البداية بقت حاجة واحدة: كريمي، والرسمة بتتجمع، وبعدها الاسم، وبعدها التطبيق — اتشال الشكل الثابت اللي كان بيظهر قبلها. ولما تفتح التطبيق بيدوّر لوحده على أي إصدار جديد، ولو فيه بيوريك الجديد وتنزّله.",
- "notes": [
-  "شاشة البداية: كريمي، والرسمة بتتجمع لحد ما تقفل، وبعدها الخط النازل ونقطة القنديل، وبعدهم الاسم، وبعدها التطبيق — مفيش شكل ثابت قبلها ولا حاجة بتفضل فوق الشاشة.",
-  "لما تفتح التطبيق بيدوّر لوحده على إصدار جديد، ولو فيه بيوريك اللي فيه وتنزّله بضغطة، من غير ما يوقف التطبيق."
- ]
+  "package": "com.moataz.adhkar",
+  "name": "Adhkar",
+  "versionName": "2.32",
+  "versionCode": 282,
+  "minAndroid": "7.0 (API 24)",
+  "apkUrl": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.32/adhkar-v2.32.apk",
+  "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.32/adhkar-v2.32.apk",
+  "apkSize": 10112258,
+  "sha256": "f658f9e43f37f23970efd5091c2aa07b9236b388a255f5d16496fbd15bca7e56",
+  "changelog": "تحسينات في تغيير الألوان والمظهر من غير نتشة.",
+  "notes": [
+    "تغيير لون التمييز بقى فوري من غير إعادة بناء الشاشة.",
+    "تغيير المظهر بقى بتلاشي سلس ومن غير ما يصفّر موضع التمرير."
+  ]
 }
