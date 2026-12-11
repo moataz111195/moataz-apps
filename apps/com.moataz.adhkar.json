@@ -1,16 +1,18 @@
 {
-  "package": "com.moataz.adhkar",
-  "name": "Adhkar",
-  "versionName": "2.32",
-  "versionCode": 282,
-  "minAndroid": "7.0 (API 24)",
-  "apkUrl": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.32/adhkar-v2.32.apk",
-  "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.32/adhkar-v2.32.apk",
-  "apkSize": 10112258,
-  "sha256": "f658f9e43f37f23970efd5091c2aa07b9236b388a255f5d16496fbd15bca7e56",
-  "changelog": "تحسينات في تغيير الألوان والمظهر من غير نتشة.",
-  "notes": [
-    "تغيير لون التمييز بقى فوري من غير إعادة بناء الشاشة.",
-    "تغيير المظهر بقى بتلاشي سلس ومن غير ما يصفّر موضع التمرير."
-  ]
+ "package": "com.moataz.adhkar",
+ "name": "Adhkar",
+ "versionName": "2.36",
+ "versionCode": 286,
+ "minAndroid": "7.0 (API 24)",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@17c79c45b4f4f97bbac376d6beefe9f5fa0af040/2-adhkar-v2.36.apk",
+ "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.36/adhkar-v2.36.apk",
+ "apkSize": 10116354,
+ "sha256": "6dee3d313316c6f92ec1d262c462e50d425058eab24f5e196fec6b2e8f411bd7",
+ "changelog": "لوحة تحديث في الشاشة الرئيسية بتوريك اللي في الإصدار الجديد وفيه زرار تنزيل، ونافذة البداية رجعت زي ما كانت، وتغيير اللون والمظهر بقى من غير نتشة، وفحص التحديث بقى بيجيب المانيفست الجديد كل مرة فمستحيل يخدمه مانيفست قديم.",
+ "notes": [
+  "لوحة تحديث في الشاشة الرئيسية: بتوريك اللي في الإصدار الجديد وفيه زرار تنزيل على طول.",
+  "نافذة البداية رجعت زي ما كانت.",
+  "تغيير لون التمييز والمظهر بقى من غير نتشة، والتمرير مش بيقفز.",
+  "فحص التحديث بقى بيجيب المانيفست الجديد كل مرة، فمستحيل يخدمه مانيفست قديم."
+ ]
 }
