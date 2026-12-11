@@ -1,17 +1,17 @@
 {
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
- "versionName": "2.37",
- "versionCode": 287,
+ "versionName": "2.38",
+ "versionCode": 288,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@49b8e1cf69a339303f2bea41dc1045757694ea77/7-adhkar-2.37.apk",
- "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.37/6-adhkar-2.37.apk",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@5c98d60afb609c255bd01523d979e7e16b7b5f4f/8-adhkar-2.38.apk",
+ "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.38/7-adhkar-2.38.apk",
  "apkSize": 10116354,
- "sha256": "9ef8f28814e5c228e5008f7550fe70ba7f7eda95c1ccb6ea7959a3e640e6db33",
- "changelog": "كارت الأذكار في الرئيسية بيفتح بالضغط على الكارت نفسه، وزر «ابدأ» الذهبي اتشال، وكارت التشغيل في تاب القرآن بقى أصغر عشان قايمة السور تبان.",
+ "sha256": "0060363bdde40520264bd6fe3f32e40cdc9f3dda3edfcdeb97884f1cd1e500a7",
+ "changelog": "كارت التشغيل في تاب القرآن بقى أصغر وأبسط: اسم القارئ وزرار التشغيل والتكرار والنوم والتحميل في بلوك واحد، والكارت لازق في صف البحث من غير فراغ.",
  "notes": [
-  "الرئيسية: كارت الأذكار بقى بيفتح بالضغط عليه، والزر الذهبي اتشال.",
-  "القرآن: كارت التشغيل بقى أصغر، وقايمة السور بقت تبان أكتر.",
-  "تغيير لون التمييز والمظهر من غير نتشة، وبانل التحديث في الرئيسية."
+  "القرآن: كارت التشغيل بقى بلوك واحد صغير وبسيط.",
+  "الكارت بقى لازق في صف البحث من غير فراغ.",
+  "الضغط على اسم القارئ لسه بيفتح قايمة القرّاء."
  ]
 }
