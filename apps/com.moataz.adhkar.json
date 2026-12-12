@@ -1,16 +1,17 @@
 {
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
- "versionName": "2.41",
- "versionCode": 291,
+ "versionName": "2.42",
+ "versionCode": 292,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@a20206d667b9ad02abaf566a4c0a95ede29afb37/2-adhkar-2.41.apk",
- "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.41/3-adhkar-2.41.apk",
- "apkSize": 10116354,
- "sha256": "ed0c2ebd7021d4c4def99d405140baf281c737ef251c68da47fc43bd7284d7c7",
- "changelog": "الإعدادات: نقط لون الخط بقت كل واحدة بتبيّن لونها الحقيقي (نهاري وليلي) بدل ما كلهم يطلعوا كريمي فاتح.",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@01c20ea8316fc9db24168942b37a0709bf5807f0/2-adhkar-2.42.apk",
+ "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.42/3-adhkar-2.42.apk",
+ "apkSize": 10120450,
+ "sha256": "2ec46f4ee55c2c71315f37d3c9ae09461b63c32bbae93ed88692ac3fbb99fcff",
+ "changelog": "لون الخط بقى بيتغيّر فعلًا: اللون اللي تختاره بيفضل بلونه ودرجته، وبس الإضاءة بتتظبط عشان يبان. وكارت التحميل بقى فيه عدّاد بالنسبة والحجم.",
  "notes": [
-  "نقط «لون الخط» الخمسة بقت بألوانها: أسود، بنّي، أزرق، أخضر، بنفسجي.",
-  "كل نقطة بتعرض لون النص في الوضعين النهاري والليلي."
+  "«لون الخط» بقى يشتغل: أخضر يبان أخضر، وأزرق يبان أزرق، في النهاري والليلي.",
+  "العدّاد في التحميل: النسبة والحجم اللي نزل من الكلي، ونسبة في صف كل سورة.",
+  "تحميل الكل: عدد السور وحجم اللي نزل لحد دلوقتي."
  ]
 }
