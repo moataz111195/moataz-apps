@@ -1,17 +1,17 @@
 {
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
- "versionName": "2.54",
- "versionCode": 304,
+ "versionName": "2.55",
+ "versionCode": 305,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@263dbd3e16b1c14b4543c0325c681b6874978e4c/1-adhkar-2.54.apk",
- "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.54/2-adhkar-2.54.apk",
- "apkSize": 9702656,
- "sha256": "d2215c003fc814a0ed277365ea53da20f9cb0115091f1cc786adffbf3e98fc42",
- "changelog": "إصلاحات وتحسينات في الصوت والإشعارات.",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@87667e39098e990e95b854cac1c5ae33a0518aab/1-adhkar-2.55.apk",
+ "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.55/2-adhkar-2.55.apk",
+ "apkSize": 10497347,
+ "sha256": "ca7b821beeeca59025164dea85573dd4294b0b35ea18e85d4ec929f404dbc867",
+ "changelog": "إصلاحات وتحسينات في الإشعارات والصوت والألوان.",
  "notes": [
-  "الأذان والصلاة على النبي بقوا بيشتغلوا على الصامت.",
-  "إشعار الدعاء بقى بييجي في معاده.",
-  "تحسينات صغيرة في تغيير الألوان."
+  "إشعار دعاء اليوم بقى إشعار صامت زي ما هو مطلوب.",
+  "تجربة الصلاة على النبي بقت دقيقة كاملة وبتشتغل والموبايل على الصامت.",
+  "لون الخط بقى بيتطبّق على التابات والنصوص كلها."
  ]
 }
