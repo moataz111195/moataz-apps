@@ -1,17 +1,16 @@
 {
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
- "versionName": "2.40",
- "versionCode": 290,
+ "versionName": "2.41",
+ "versionCode": 291,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@796e1182113dfa8a0dd09fe3c8a1a838e1ca621a/4-adhkar-2.40.apk",
- "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.40/11-adhkar-2.40.apk",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@a20206d667b9ad02abaf566a4c0a95ede29afb37/2-adhkar-2.41.apk",
+ "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.41/3-adhkar-2.41.apk",
  "apkSize": 10116354,
- "sha256": "47d268e61e03fedf838b4c231c4b410ce452d58c028e2fe0f168c0610c0bc543",
- "changelog": "الإعدادات: صفوف الألوان بقت بأسمائها — لون خلفية التطبيق، لون الخط، ألوان أكثر — والشريحة الفاضية بقت تدرّج ألوان واضح، ولون الخط بقى يتغيّر فعلًا.",
+ "sha256": "ed0c2ebd7021d4c4def99d405140baf281c737ef251c68da47fc43bd7284d7c7",
+ "changelog": "الإعدادات: نقط لون الخط بقت كل واحدة بتبيّن لونها الحقيقي (نهاري وليلي) بدل ما كلهم يطلعوا كريمي فاتح.",
  "notes": [
-  "«لون خلفية التطبيق» و«لون الخط» و«ألوان أكثر»: كل صف بيعمل اللي اسمه بيقوله.",
-  "شريحة التدرّج بدل الكبسولة الفاضية، وصف لون الخط بقى فيه منتقي كامل.",
-  "منتقي الألوان: الشرائط بقت متعلّمة (اللون، الدرجة، معاينة) ونص المعاينة بقى مقروء."
+  "نقط «لون الخط» الخمسة بقت بألوانها: أسود، بنّي، أزرق، أخضر، بنفسجي.",
+  "كل نقطة بتعرض لون النص في الوضعين النهاري والليلي."
  ]
 }
