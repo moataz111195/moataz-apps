@@ -1,16 +1,17 @@
 {
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
- "versionName": "2.49",
- "versionCode": 299,
+ "versionName": "2.50",
+ "versionCode": 300,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@5910f0f1e43fbe3fd183c717fb1d5a423c564325/1-adhkar-2.49.apk",
- "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.49/2-adhkar-2.49.apk",
- "apkSize": 9698560,
- "sha256": "fa914d411de87d51cbee3e5f3f02637fc5e56f8d343d69b5c4b431a8ab868ef2",
- "changelog": "صوت الحرم بقى هو الاحتياطي لو الصوت المختار مشتغلش، وشلنا صوت الأذان القديم اللي كان مخزّن.",
+ "apkUrl": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.50/2-adhkar-2.50.apk",
+ "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.50/2-adhkar-2.50.apk",
+ "apkSize": 9702656,
+ "sha256": "37ed8277a9402f0f6951b213407dd3f675c937770b11798227f8ac2d55314eef",
+ "changelog": "لون الخط بقى بيتغيّر فورًا وبيفضل بعد ما تقفل التطبيق، وفيه ألوان أكتر: عشرة ألوان جاهزة، وشبكة ألوان كاملة في «ألوان أكثر».",
  "notes": [
-  "ست اختيارات زي ما هي، والحرم المكي مكانه زي ما هو.",
-  "التطبيق بقى أصغر بحوالي ١.٨ ميجا بعد شيل الملف القديم."
+  "لون الخط بيتطبق على طول لما تختار، ومش محتاج تعيد تشغيل التطبيق.",
+  "عشرة ألوان جاهزة للخط بدل خمسة، سطرين مرتبين.",
+  "«ألوان أكثر» فيه شبكة ألوان كاملة: كل سطر درجة لون بتدرّجها من الفاتح للغامق، وأي لون تدوس عليه بيتطبق في وقته."
  ]
 }
