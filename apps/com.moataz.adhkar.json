@@ -1,17 +1,17 @@
 {
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
- "versionName": "2.68",
- "versionCode": 318,
+ "versionName": "2.70",
+ "versionCode": 320,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@fe0abb3e751692e3f8ef83aea5a046e6c978fa62/adhkar-2.68-fb055eb2.apk",
- "apkMirror": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@fe0abb3e751692e3f8ef83aea5a046e6c978fa62/adhkar-2.68-fb055eb2.apk",
- "apkSize": 9731328,
- "sha256": "37d71f452413bd84e1a179590d80c453c6cd5c85837d6d045e62710c15ba79d2",
- "changelog": "أحمد طالب بن حميد اتضاف لقايمة القرّاء، والسور اللي مش عنده بتظهر «غير متاح» بدل ما تفشل.",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@4b285c7cf4a3671535c29128689c7fda39412eed/adhkar-2.70-da56f1ee.apk",
+ "apkMirror": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@4b285c7cf4a3671535c29128689c7fda39412eed/adhkar-2.70-da56f1ee.apk",
+ "apkSize": 9735424,
+ "sha256": "be6331d6cb8c0169a494125cabe2e0ed38890300b21391b7cfea98d8c52213c1",
+ "changelog": "التنزيل بقى ليه زرار توقيف حقيقي، ووقف تحميل القرآن بيسيب اللي نزل ويقفل الاتصال.",
  "notes": [
-  "القارئ أحمد طالب بن حميد (رواية حفص عن عاصم) بقى في قايمة القرّاء ويشتغل معاه التشغيل والتحميل.",
-  "السور السبع اللي مش متاحة عنده بتظهر «غير متاح لهذا القارئ»، والتحميل الكل بيعدّيها.",
-  "تحسينات في الصمت بعد الأذان: إقفال المفتاح مايسيبش الموبايل صامت، والمنبّه بيرجّع الصوت بدقة."
+  "زرار التَّوْقِيف في شاشة التحميل بيلغي التنزيل فعلًا، وزرار الكارت بيبقى إِيْقَاف التَّنْزِيل.",
+  "وقف تحميل القرآن بيقفل الاتصال ويمسح الملف الناقص، والعداد وزر تَحْمِيل الكُلّ بيرجعوا على طول.",
+  "نفس التوقيف بيبان في شاشة التحديث جوه التطبيق."
  ]
 }
