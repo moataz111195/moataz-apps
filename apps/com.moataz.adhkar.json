@@ -1,17 +1,16 @@
 {
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
- "versionName": "2.48",
- "versionCode": 298,
+ "versionName": "2.49",
+ "versionCode": 299,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@82aa890d927a7b62d30ff91e6fd2108b262ce3ff/1-adhkar-2.48.apk",
- "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.48/2-adhkar-2.48.apk",
- "apkSize": 11476295,
- "sha256": "ad2a92bea0f11dfab3136af88c2e3570ad718172e1788421a6956d6445bd72b6",
- "changelog": "صوت أذان سادس في «صوت الأذان»: الحرم المكي، تسجيل حي من المسجد الحرام.",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@5910f0f1e43fbe3fd183c717fb1d5a423c564325/1-adhkar-2.49.apk",
+ "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.49/2-adhkar-2.49.apk",
+ "apkSize": 9698560,
+ "sha256": "fa914d411de87d51cbee3e5f3f02637fc5e56f8d343d69b5c4b431a8ab868ef2",
+ "changelog": "صوت الحرم بقى هو الاحتياطي لو الصوت المختار مشتغلش، وشلنا صوت الأذان القديم اللي كان مخزّن.",
  "notes": [
-  "ست اختيارات لصوت الأذان، وآخرهم «الحرم المكي».",
-  "التسجيل اللي بعتّه، مقصوص على الأذان نفسه.",
-  "أصوات الأذان الخمسة زي ما هي، واختيارك المسجّل مبيتغيرش."
+  "ست اختيارات زي ما هي، والحرم المكي مكانه زي ما هو.",
+  "التطبيق بقى أصغر بحوالي ١.٨ ميجا بعد شيل الملف القديم."
  ]
 }
