@@ -4,7 +4,7 @@
  "versionName": "2.50",
  "versionCode": 300,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.50/2-adhkar-2.50.apk",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@5ba8994445e3a501347c73b4d02ec8061f7c73c7/5-adhkar-2.50.apk",
  "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.50/2-adhkar-2.50.apk",
  "apkSize": 9702656,
  "sha256": "37ed8277a9402f0f6951b213407dd3f675c937770b11798227f8ac2d55314eef",
