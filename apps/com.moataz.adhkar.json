@@ -1,17 +1,17 @@
 {
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
- "versionName": "2.39",
- "versionCode": 289,
+ "versionName": "2.40",
+ "versionCode": 290,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@312a7587fa6ae53313d5599f1f6f990c207ecd5b/3-adhkar-2.39.apk",
- "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.39/7-adhkar-2.39.apk",
+ "apkUrl": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.40/11-adhkar-2.40.apk",
+ "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.40/11-adhkar-2.40.apk",
  "apkSize": 10116354,
- "sha256": "773913c390d0be37e194a017f3fb827983b5cc58bc3d84d7b3a6c9a5b704a870",
- "changelog": "التحديث بقى ييجي في كل فتحة للتطبيق مش مرة واحدة، ولو نزّلت التحديث بيفتح المثبّت لوحده بعد ما تسمح بالمصادر، والهزة الخفيفة بقت في كل التطبيق.",
+ "sha256": "47d268e61e03fedf838b4c231c4b410ce452d58c028e2fe0f168c0610c0bc543",
+ "changelog": "الإعدادات: صفوف الألوان بقت بأسمائها — لون خلفية التطبيق، لون الخط، ألوان أكثر — والشريحة الفاضية بقت تدرّج ألوان واضح، ولون الخط بقى يتغيّر فعلًا.",
  "notes": [
-  "نافذة «إصدار جديد» بتيجي في كل فتحة للتطبيق، مش مرة واحدة في عمر التشغيل.",
-  "بعد السماح بتثبيت التطبيقات، المثبّت بيفتح لوحده — تنزيل واحد كفاية.",
-  "هزة خفيفة في كل زرار وتاب في التطبيق."
+  "«لون خلفية التطبيق» و«لون الخط» و«ألوان أكثر»: كل صف بيعمل اللي اسمه بيقوله.",
+  "شريحة التدرّج بدل الكبسولة الفاضية، وصف لون الخط بقى فيه منتقي كامل.",
+  "منتقي الألوان: الشرائط بقت متعلّمة (اللون، الدرجة، معاينة) ونص المعاينة بقى مقروء."
  ]
 }
