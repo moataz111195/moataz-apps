@@ -4,7 +4,7 @@
  "versionName": "2.40",
  "versionCode": 290,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.40/11-adhkar-2.40.apk",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@796e1182113dfa8a0dd09fe3c8a1a838e1ca621a/4-adhkar-2.40.apk",
  "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.40/11-adhkar-2.40.apk",
  "apkSize": 10116354,
  "sha256": "47d268e61e03fedf838b4c231c4b410ce452d58c028e2fe0f168c0610c0bc543",
