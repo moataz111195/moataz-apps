@@ -4,10 +4,10 @@
  "versionName": "2.55",
  "versionCode": 305,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@87667e39098e990e95b854cac1c5ae33a0518aab/1-adhkar-2.55.apk",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@3cd5f57f72e141f242fa81a37355c4729fd08b24/3-adhkar-2.55.apk",
  "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.55/2-adhkar-2.55.apk",
  "apkSize": 10497347,
- "sha256": "ca7b821beeeca59025164dea85573dd4294b0b35ea18e85d4ec929f404dbc867",
+ "sha256": "fe49cdcc8b05cee05e60c05eb24df7bb48a4671d9996ebeec61c780fffc583be",
  "changelog": "إصلاحات وتحسينات في الإشعارات والصوت والألوان.",
  "notes": [
   "إشعار دعاء اليوم بقى إشعار صامت زي ما هو مطلوب.",
