@@ -1,17 +1,18 @@
 {
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
- "versionName": "2.63",
- "versionCode": 313,
+ "versionName": "2.67",
+ "versionCode": 317,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@207a0e76055f730d1491251e005d47cd3cf97dc8/1-adhkar-2.63.apk",
- "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.63/2-adhkar-2.63.apk",
- "apkSize": 9723136,
- "sha256": "5126305a6ea3524e630176169bc3ca3934846bbbf77f7eff2ab24707a2339494",
- "changelog": "متابعة تحميل السُّوَر والتلاوة.",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@0adde55ff0cd6f9cc7da64204c8eae7feca4c69d/adhkar-2.67-ce87977c.apk",
+ "apkMirror": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@0adde55ff0cd6f9cc7da64204c8eae7feca4c69d/adhkar-2.67-ce87977c.apk",
+ "apkSize": 9731328,
+ "sha256": "aa53936547b6aea712c26222d00d448677de46eb3ae228b758653cb47b8e92d2",
+ "changelog": "الصمت بعد الأذان: الموبايل بيسكت مدة بتختارها بعد كل صلاة، وبيرجع زي ما كان لوحده.",
  "notes": [
-  "تقدّم التحميل بيظهر على صف السورة وفي إشعار صامت.",
-  "التطبيق بيقول أي سورة خلصت وأي سورة بدأ تحميلها.",
-  "نفس الإشعار بيعرض السورة والقارئ أثناء التلاوة."
+  "الصمت بعد الأذان: مفتاح في الإعدادات، وأول ما تفتحه الخمس صلوات بيبقوا ١٠ دقايق.",
+  "كل صلاة ليها مدتها: بدون أو ١٠/١٥/٢٠/٣٠ دقيقة، أو مدة بتكتبها بنفسك.",
+  "محتاج إذن «عدم الإزعاج» من إعدادات أندرويد، ومن غيره الصمت مش بيشتغل.",
+  "المكالمات المهمة والمنبّهات بتفضل زي ما هي مظبوطة في الجهاز."
  ]
 }
