@@ -1,17 +1,16 @@
 {
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
- "versionName": "2.46",
- "versionCode": 296,
+ "versionName": "2.47",
+ "versionCode": 297,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@3ea3145cbc15b031a486b93f32c9495139b18596/2-adhkar-2.46.apk",
- "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.46/2-adhkar-2.46.apk",
- "apkSize": 11005255,
- "sha256": "eaab658f6eaea207e71578b4e9023c22541cd11969492da7f6305c3a6abea53f",
- "changelog": "صوت أذان جديد في «صوت الأذان»: الحرم المكي، تسجيل حي من المسجد الحرام. باقي الأصوات الخمسة زي ما هي.",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@631e222d886ddba20daa1495cb1aefbff9715664/1-adhkar-2.47.apk",
+ "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.47/2-adhkar-2.47.apk",
+ "apkSize": 10120450,
+ "sha256": "609cd6859d6af82e71fc3d6457c2a2c4800fbf6366bdb66166270650470d870a",
+ "changelog": "صوت الحرم اللي اتضاف في 2.46 اتشال، ورجعت أصوات الأذان خمسة زي الأول.",
  "notes": [
-  "ست اختيارات لصوت الأذان، وآخرهم «الحرم المكي».",
-  "التسجيل من المسجد الحرام، والمؤذن الشيخ نايف بن صالح فيدة.",
-  "الاختيار اللي مسجّل عندك مبيتغيرش."
+  "أصوات الأذان الخمسة زي ما هي، واختيارك المسجّل مبيتغيرش.",
+  "باقي التطبيق زي 2.46 من غير أي تغيير تاني."
  ]
 }
