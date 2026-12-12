@@ -1,17 +1,17 @@
 {
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
- "versionName": "2.57",
- "versionCode": 307,
+ "versionName": "2.58",
+ "versionCode": 308,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@bf698f8afd59f549377a274fa580d04e420f11ea/1-adhkar-2.57.apk",
- "apkMirror": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@bf698f8afd59f549377a274fa580d04e420f11ea/1-adhkar-2.57.apk",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@0004609a793074b53e9a1bfd330be9ff53d5800c/3-adhkar-2.58.apk",
+ "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.58/2-adhkar-2.58.apk",
  "apkSize": 10497347,
- "sha256": "8e51bd114263bd7cef09593982678bafe5ab160d5dfe2adf48f46deb0d2538b7",
+ "sha256": "6c4394a63f02671a8ed83c27bcf50d2560db5ed448ccb9b14bfc30d3ee1fe47f",
  "changelog": "إصلاحات وتحسينات في الألوان والإشعارات.",
  "notes": [
-  "لون الخط بقى بيتغيّر على طول من غير ما تقفل التطبيق.",
-  "التاب المختار بقى بياخد نفس لون الخط.",
+  "لون الخط بقى بيوصل للتاب المختار كمان، زي باقي النصوص.",
+  "تجربة الصلاة على النبي بتقف لوحدها بعد ما تخلص.",
   "الأذان والصلاة على النبي بيطلعوا وهمّا على الصامت."
  ]
 }
