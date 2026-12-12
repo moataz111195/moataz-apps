@@ -1,16 +1,17 @@
 {
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
- "versionName": "2.45",
- "versionCode": 295,
+ "versionName": "2.46",
+ "versionCode": 296,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@85932c920f31164868d23028ba76bdde0a04ace4/1-adhkar-2.45.apk",
- "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.45/2-adhkar-2.45.apk",
- "apkSize": 10120450,
- "sha256": "8feb656d3342ccc7c09d5fd2a18b4b0cfec161834eb1ef215eeca415f023490b",
- "changelog": "إصلاح قفل التطبيق في 2.44: سطر زيادة في صف ألوان الإعدادات كان بيضيف آخر صف نقط مرتين، فالتطبيق كان بيقفل وهو بيفتح.",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@3ea3145cbc15b031a486b93f32c9495139b18596/2-adhkar-2.46.apk",
+ "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.46/2-adhkar-2.46.apk",
+ "apkSize": 11005255,
+ "sha256": "eaab658f6eaea207e71578b4e9023c22541cd11969492da7f6305c3a6abea53f",
+ "changelog": "صوت أذان جديد في «صوت الأذان»: الحرم المكي، تسجيل حي من المسجد الحرام. باقي الأصوات الخمسة زي ما هي.",
  "notes": [
-  "التطبيق بيفتح تاني من غير ما يقفل.",
-  "نفس ألوان 2.44: تسعة ألوان خلفية، وشريحة التدرّج في «ألوان أكثر»."
+  "ست اختيارات لصوت الأذان، وآخرهم «الحرم المكي».",
+  "التسجيل من المسجد الحرام، والمؤذن الشيخ نايف بن صالح فيدة.",
+  "الاختيار اللي مسجّل عندك مبيتغيرش."
  ]
 }
