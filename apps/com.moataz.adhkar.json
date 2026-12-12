@@ -1,17 +1,15 @@
 {
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
- "versionName": "2.58",
- "versionCode": 308,
+ "versionName": "2.59",
+ "versionCode": 309,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@0004609a793074b53e9a1bfd330be9ff53d5800c/3-adhkar-2.58.apk",
- "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.58/2-adhkar-2.58.apk",
- "apkSize": 10497347,
- "sha256": "6c4394a63f02671a8ed83c27bcf50d2560db5ed448ccb9b14bfc30d3ee1fe47f",
- "changelog": "إصلاحات وتحسينات في الألوان والإشعارات.",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@d5e71a621539a7abe4e2f8b4f11bfc2332e75799/1-adhkar-2.59.apk",
+ "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.59/2-adhkar-2.59.apk",
+ "apkSize": 9723136,
+ "sha256": "2f9bee4060c3c4b3e14adee053c6ebe0679973240c378f81035ed7a86256bfac",
+ "changelog": "تسجيل جديد للصلاة على النبي.",
  "notes": [
-  "لون الخط بقى بيوصل للتاب المختار كمان، زي باقي النصوص.",
-  "تجربة الصلاة على النبي بتقف لوحدها بعد ما تخلص.",
-  "الأذان والصلاة على النبي بيطلعوا وهمّا على الصامت."
+  "التجربة بتشغّل التسجيل الجديد مرة واحدة وبتقف."
  ]
 }
