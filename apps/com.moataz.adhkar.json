@@ -1,13 +1,13 @@
 {
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
- "versionName": "2.51",
- "versionCode": 301,
+ "versionName": "2.52",
+ "versionCode": 302,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@3f02768ddda6fea5b0eaa8e8c98aa40bf0babd0e/1-adhkar-2.51.apk",
- "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.51/2-adhkar-2.51.apk",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@92582e603b1a1e31c83d1278eec1cf2c37c7022e/1-adhkar-2.52.apk",
+ "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.52/2-adhkar-2.52.apk",
  "apkSize": 9702656,
- "sha256": "7fa312eb5982f4a9f0781988bedd9890352007b8d394e4a20281c7c9d7586a2c",
+ "sha256": "9c5c3d9ee4ef5294c4681738e44801af3fe66a0088c27985784787c38a8014fc",
  "changelog": "لون الخط بقى بيتغيّر في كل الشاشات وبيفضل بعد ما تقفل التطبيق، والأذان والصلاة على النبي بقوا بيشتغلوا على الصامت، وإشعار الدعاء بقى بييجي في معاده.",
  "notes": [
   "لون الخط بيتطبق على الرئيسية والأذكار والمصحف زي الإعدادات، وبيفضل محفوظ.",
