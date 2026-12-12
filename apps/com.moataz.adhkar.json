@@ -1,16 +1,16 @@
 {
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
- "versionName": "2.43",
- "versionCode": 293,
+ "versionName": "2.45",
+ "versionCode": 295,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@c6554743cb5ce906f84430783a2b5ac1d988ddb3/4-adhkar-2.43.apk",
- "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.43/5-adhkar-2.43.apk",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@85932c920f31164868d23028ba76bdde0a04ace4/1-adhkar-2.45.apk",
+ "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.45/2-adhkar-2.45.apk",
  "apkSize": 10120450,
- "sha256": "f575eaeedd0c4e2d59429c47caf86b040cfe4b0e634322db17abe2c19137face",
- "changelog": "الإعدادات: شريحة الألوان بقت جنب النقط في نفس الصف، والخلفية الزجاجية بقت تاخد لون خلفية التطبيق اللي تختاره — نهارًا وليلًا.",
+ "sha256": "8feb656d3342ccc7c09d5fd2a18b4b0cfec161834eb1ef215eeca415f023490b",
+ "changelog": "إصلاح قفل التطبيق في 2.44: سطر زيادة في صف ألوان الإعدادات كان بيضيف آخر صف نقط مرتين، فالتطبيق كان بيقفل وهو بيفتح.",
  "notes": [
-  "شريحة التدرّج في صف «لون الخط» بقت ملزوقة في النقط، مش على طرف الكارت.",
-  "الكروت الزجاجية بقت تاخد لون خلفية التطبيق، ومعاها اللون المخصص من «ألوان أكثر»."
+  "التطبيق بيفتح تاني من غير ما يقفل.",
+  "نفس ألوان 2.44: تسعة ألوان خلفية، وشريحة التدرّج في «ألوان أكثر»."
  ]
 }
