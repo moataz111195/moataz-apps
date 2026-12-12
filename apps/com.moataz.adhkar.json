@@ -1,17 +1,17 @@
 {
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
- "versionName": "2.64",
- "versionCode": 314,
+ "versionName": "2.63",
+ "versionCode": 313,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.64/2-adhkar-2.64.apk",
- "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.64/2-adhkar-2.64.apk",
- "apkSize": 9727232,
- "sha256": "db1b73b61881d07f83f006faa954d5d9f4d44d83a5eb3a2ba6f13dca471e8b86",
- "changelog": "تحسين تحميل القرآن والتحكم في التلاوة.",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@207a0e76055f730d1491251e005d47cd3cf97dc8/1-adhkar-2.63.apk",
+ "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.63/2-adhkar-2.63.apk",
+ "apkSize": 9723136,
+ "sha256": "5126305a6ea3524e630176169bc3ca3934846bbbf77f7eff2ab24707a2339494",
+ "changelog": "متابعة تحميل السُّوَر والتلاوة.",
  "notes": [
-  "تحميل الترتيل والتجويد بشكل منفصل.",
-  "التحكم في التلاوة من إشعار المشغّل.",
-  "تحميل الكل بيتجهز من غير انتظار حساب الحجم."
+  "تقدّم التحميل بيظهر على صف السورة وفي إشعار صامت.",
+  "التطبيق بيقول أي سورة خلصت وأي سورة بدأ تحميلها.",
+  "نفس الإشعار بيعرض السورة والقارئ أثناء التلاوة."
  ]
 }
