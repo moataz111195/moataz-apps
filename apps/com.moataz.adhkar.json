@@ -1,15 +1,15 @@
 {
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
- "versionName": "2.59",
- "versionCode": 309,
+ "versionName": "2.60",
+ "versionCode": 310,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@d5e71a621539a7abe4e2f8b4f11bfc2332e75799/1-adhkar-2.59.apk",
- "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.59/2-adhkar-2.59.apk",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@c28876d5ca3f8b6587f8484ecccbf27b96c9ac80/1-adhkar-2.60.apk",
+ "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.60/2-adhkar-2.60.apk",
  "apkSize": 9723136,
- "sha256": "2f9bee4060c3c4b3e14adee053c6ebe0679973240c378f81035ed7a86256bfac",
- "changelog": "تسجيل جديد للصلاة على النبي.",
+ "sha256": "bcde65521ffaa060c2485712391379f0f7647a09ceffd80ceb430cd7de194a18",
+ "changelog": "الاختيار المحدد بقى بلون واضح.",
  "notes": [
-  "التجربة بتشغّل التسجيل الجديد مرة واحدة وبتقف."
+  "شرايح الترتيل والتجويد بتاخد عرض الكلام من غير قص."
  ]
 }
