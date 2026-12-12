@@ -1,17 +1,16 @@
 {
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
- "versionName": "2.42",
- "versionCode": 292,
+ "versionName": "2.43",
+ "versionCode": 293,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@01c20ea8316fc9db24168942b37a0709bf5807f0/2-adhkar-2.42.apk",
- "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.42/3-adhkar-2.42.apk",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@c6554743cb5ce906f84430783a2b5ac1d988ddb3/4-adhkar-2.43.apk",
+ "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.43/5-adhkar-2.43.apk",
  "apkSize": 10120450,
- "sha256": "2ec46f4ee55c2c71315f37d3c9ae09461b63c32bbae93ed88692ac3fbb99fcff",
- "changelog": "لون الخط بقى بيتغيّر فعلًا: اللون اللي تختاره بيفضل بلونه ودرجته، وبس الإضاءة بتتظبط عشان يبان. وكارت التحميل بقى فيه عدّاد بالنسبة والحجم.",
+ "sha256": "f575eaeedd0c4e2d59429c47caf86b040cfe4b0e634322db17abe2c19137face",
+ "changelog": "الإعدادات: شريحة الألوان بقت جنب النقط في نفس الصف، والخلفية الزجاجية بقت تاخد لون خلفية التطبيق اللي تختاره — نهارًا وليلًا.",
  "notes": [
-  "«لون الخط» بقى يشتغل: أخضر يبان أخضر، وأزرق يبان أزرق، في النهاري والليلي.",
-  "العدّاد في التحميل: النسبة والحجم اللي نزل من الكلي، ونسبة في صف كل سورة.",
-  "تحميل الكل: عدد السور وحجم اللي نزل لحد دلوقتي."
+  "شريحة التدرّج في صف «لون الخط» بقت ملزوقة في النقط، مش على طرف الكارت.",
+  "الكروت الزجاجية بقت تاخد لون خلفية التطبيق، ومعاها اللون المخصص من «ألوان أكثر»."
  ]
 }
