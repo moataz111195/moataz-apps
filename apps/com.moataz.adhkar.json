@@ -1,16 +1,17 @@
 {
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
- "versionName": "2.62",
- "versionCode": 312,
+ "versionName": "2.63",
+ "versionCode": 313,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@85dbda193e28d4115b677cccc3e3aac94ed3199b/4-adhkar-2.62.apk",
- "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.62/2-adhkar-2.62.apk",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@207a0e76055f730d1491251e005d47cd3cf97dc8/1-adhkar-2.63.apk",
+ "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.63/2-adhkar-2.63.apk",
  "apkSize": 9723136,
- "sha256": "2d1b2a8bd1c5e24b44b93ab3a9f45f527c298575f8307cf936f46fac287d8bbc",
- "changelog": "إصلاحات في القراءة والاستماع للقرآن.",
+ "sha256": "5126305a6ea3524e630176169bc3ca3934846bbbf77f7eff2ab24707a2339494",
+ "changelog": "متابعة تحميل السُّوَر والتلاوة.",
  "notes": [
-  "صفوف القراءة بتفتح المصحف من غير أزرار تشغيل أو تحميل.",
-  "البحث في الاستماع بيشغّل السورة، والتلاوة بتكمّل لما تنقل بين التبويبات."
+  "تقدّم التحميل بيظهر على صف السورة وفي إشعار صامت.",
+  "التطبيق بيقول أي سورة خلصت وأي سورة بدأ تحميلها.",
+  "نفس الإشعار بيعرض السورة والقارئ أثناء التلاوة."
  ]
 }
