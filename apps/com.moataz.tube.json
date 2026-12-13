@@ -1,12 +1,12 @@
 {
   "package": "com.moataz.tube",
   "name": "MTube",
-  "versionName": "2.3.7",
-  "versionCode": 237,
+  "versionName": "2.3.8",
+  "versionCode": 238,
   "minAndroid": "7.0 (API 24)",
-  "apkUrl": "https://raw.githubusercontent.com/moataz111195/moataz-apps/9e9b65f2fb9a07cf153f503af143f3e6e5dbb475/mtube-2.3.7-36c9a1a0.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@9e9b65f2fb9a07cf153f503af143f3e6e5dbb475/mtube-2.3.7-36c9a1a0.apk",
-  "sha256": "e7cc60963ce932653b01889a2ae6a88d812220df368e8864ca170d2b52b81f47",
-  "changelog": "لما النت يبقى ضعيف الفيديو بقى يستنى شوية ويرجع يكمّل بدل ما يقطع كل شوية. باقي التطبيق زي ما هو.",
+  "apkUrl": "https://raw.githubusercontent.com/moataz111195/moataz-apps/bb35141b6148d826d560948a6309d702b680770c/1-mtube-2.3.8.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@bb35141b6148d826d560948a6309d702b680770c/1-mtube-2.3.8.apk",
+  "sha256": "f3b64dba52a972a3662f948c43ce64e299f6af4fbe00bb152f02b95c6b31bf78",
+  "changelog": "التحديث بقى مايزنّش عليك لو إنت على آخر إصدار، ولو التنزيل فشل بيقول السبب، وبيجرّب السيرفر التاني لوحده.",
   "apkSize": 5421393
 }
