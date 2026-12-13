@@ -1,17 +1,18 @@
 {
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
- "versionName": "2.70",
- "versionCode": 320,
+ "versionName": "2.71",
+ "versionCode": 321,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@4b285c7cf4a3671535c29128689c7fda39412eed/adhkar-2.70-da56f1ee.apk",
- "apkMirror": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@4b285c7cf4a3671535c29128689c7fda39412eed/adhkar-2.70-da56f1ee.apk",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@aecaeffa1b80341dfa0fa786bdad4846404dc020/adhkar-2.71-657206be.apk",
+ "apkMirror": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@aecaeffa1b80341dfa0fa786bdad4846404dc020/adhkar-2.71-657206be.apk",
  "apkSize": 9735424,
- "sha256": "be6331d6cb8c0169a494125cabe2e0ed38890300b21391b7cfea98d8c52213c1",
- "changelog": "التنزيل بقى ليه زرار توقيف حقيقي، ووقف تحميل القرآن بيسيب اللي نزل ويقفل الاتصال.",
+ "sha256": "55c068aa0c591481c7b36ff4a6b8c5f0c764f570f054dcc0c528ebaee88f62b5",
+ "changelog": "التنزيل بقى يكمّل من مكانه لو وقف، وزرار استئناف الكل، ووقت الصلاة القادمة بقى بنفس خط باقي الأوقات.",
  "notes": [
-  "زرار التَّوْقِيف في شاشة التحميل بيلغي التنزيل فعلًا، وزرار الكارت بيبقى إِيْقَاف التَّنْزِيل.",
-  "وقف تحميل القرآن بيقفل الاتصال ويمسح الملف الناقص، والعداد وزر تَحْمِيل الكُلّ بيرجعوا على طول.",
-  "نفس التوقيف بيبان في شاشة التحديث جوه التطبيق."
+  "لو وقفت تحميل سورة في النص، دوس عليها تاني وهتكمّل من نفس البايت بدل ما تبدأ من الأول.",
+  "«استئناف الكل» بيكمّل كل السور الناقصة مرة واحدة، وبيبان بس لما يبقى فيه حاجة نكمّلها.",
+  "لو الشبكة قطعت، التحميل بيحاول تاني مرتين لوحده وبعدها الصف بيقول إنه ينفع يكمّل.",
+  "وقت الصلاة القادمة بقى بنفس خط وقوة باقي الأوقات على الشاشة."
  ]
 }
