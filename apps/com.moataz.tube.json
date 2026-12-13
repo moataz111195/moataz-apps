@@ -1,12 +1,12 @@
 {
   "package": "com.moataz.tube",
   "name": "MTube",
-  "versionName": "2.3.6",
-  "versionCode": 236,
+  "versionName": "2.3.7",
+  "versionCode": 237,
   "minAndroid": "7.0 (API 24)",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@2c5d9e87f83a724e641b2e31146eb0c58e10d855/1-mtube-v2.3.6.apk",
-  "apkMirror": "https://github.com/Moataz111195/moataz-apps/releases/download/mtube-v2.3.6/mtube-v2.3.6.apk",
-  "sha256": "fd468d67db7e582dfbe5ae70cfe39f5b9ff5fe20cabfc421fc48353c6abd1ac8",
-  "changelog": "لما التطبيق ميقدرش يجيب روابط الفيديو، بقى بيفتحه ويشغّله جوه التطبيق بدل ما يفشل. باقي التطبيق زي ما هو.",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@9e9b65f2fb9a07cf153f503af143f3e6e5dbb475/mtube-2.3.7-36c9a1a0.apk",
+  "apkMirror": "https://raw.githubusercontent.com/moataz111195/moataz-apps/9e9b65f2fb9a07cf153f503af143f3e6e5dbb475/mtube-2.3.7-36c9a1a0.apk",
+  "sha256": "e7cc60963ce932653b01889a2ae6a88d812220df368e8864ca170d2b52b81f47",
+  "changelog": "لما النت يبقى ضعيف الفيديو بقى يستنى شوية ويرجع يكمّل بدل ما يقطع كل شوية. باقي التطبيق زي ما هو.",
   "apkSize": 5421393
 }
