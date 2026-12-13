@@ -1,16 +1,16 @@
 {
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
- "versionName": "2.71",
- "versionCode": 321,
+ "versionName": "2.72",
+ "versionCode": 322,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@aecaeffa1b80341dfa0fa786bdad4846404dc020/adhkar-2.71-657206be.apk",
- "apkMirror": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@aecaeffa1b80341dfa0fa786bdad4846404dc020/adhkar-2.71-657206be.apk",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@540b4359148f524547ea402b62c64a8feac7e79e/1-adhkar-2.72-7228d87f.apk",
+ "apkMirror": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@540b4359148f524547ea402b62c64a8feac7e79e/1-adhkar-2.72-7228d87f.apk",
  "apkSize": 9735424,
- "sha256": "55c068aa0c591481c7b36ff4a6b8c5f0c764f570f054dcc0c528ebaee88f62b5",
- "changelog": "التنزيل بقى يكمّل من مكانه لو وقف، وزرار استئناف الكل، ووقت الصلاة القادمة بقى بنفس خط باقي الأوقات.",
+ "sha256": "7228d87f88bd68f1e6b7a5c52a7dd4ed041071160b863a35a163805fdda7d47e",
+ "changelog": "التنزيل بقى يكمّل صح حتى لو السيرفر ماردّش على طلب الاستئناف، فمش بيرجع يبدأ من الأول.",
  "notes": [
-  "لو وقفت تحميل سورة في النص، دوس عليها تاني وهتكمّل من نفس البايت بدل ما تبدأ من الأول.",
+  "لو وقفت تحميل سورة في النص، دوس عليها تاني وهتكمّل من نفس البايت بدل ما تبدأ من الأول، حتى لو السيرفر مارضيش يكمّل.",
   "«استئناف الكل» بيكمّل كل السور الناقصة مرة واحدة، وبيبان بس لما يبقى فيه حاجة نكمّلها.",
   "لو الشبكة قطعت، التحميل بيحاول تاني مرتين لوحده وبعدها الصف بيقول إنه ينفع يكمّل.",
   "وقت الصلاة القادمة بقى بنفس خط وقوة باقي الأوقات على الشاشة."
