@@ -1,12 +1,12 @@
 {
   "package": "com.moataz.tube",
   "name": "MTube",
-  "versionName": "2.4.0",
-  "versionCode": 240,
+  "versionName": "2.3.9",
+  "versionCode": 239,
   "minAndroid": "7.0 (API 24)",
-  "apkUrl": "https://github.com/moataz111195/moataz-apps/releases/download/mtube-v2.4.0/mtube-2.4.0-eb4cff02.apk",
-  "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/mtube-v2.4.0/mtube-2.4.0-eb4cff02.apk",
-  "sha256": "f43bbb97062325d99d786dddb1ef073f79e1207fd8a9e7101e95a388fbfbb889",
-  "changelog": "رقم النسخة بقى صح، والتحديث مش هيظهر غير لما يكون فيه نسخة أحدث فعلًا، ولو التنزيل فشل بيقول السبب.",
+  "apkUrl": "https://raw.githubusercontent.com/moataz111195/moataz-apps/77b065ed93f0e82d22ff3b4a4e263f0bf848cc7a/1-mtube-2.3.9.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@77b065ed93f0e82d22ff3b4a4e263f0bf848cc7a/1-mtube-2.3.9.apk",
+  "sha256": "ade6b98bbf881071f9870d2016a2ba2f4f6b8d173293cb147eb3c0e662d8be2b",
+  "changelog": "التحديث بقى مايزنّش عليك لو إنت على آخر إصدار، ولو التنزيل فشل بيقول السبب، وبيجرّب السيرفر التاني لوحده.",
   "apkSize": 5421393
 }
