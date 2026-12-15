@@ -4,7 +4,7 @@
   "versionName": "6.9",
   "versionCode": 60,
   "minAndroid": "7.0 (API 24)",
-  "apkUrl": "https://github.com/moataz111195/moataz-apps/releases/download/ibreez-v6.9/ibreez-6.9-19c75de0.apk",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@2f5841d/ibreez-6.9-19c75de0.apk",
   "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/ibreez-v6.9/ibreez-6.9-19c75de0.apk",
   "sha256": "ddbdd8b2d84c0c542d1ef200949521d222e46f4832fac7e69026c37ff33623db",
   "changelog": "الخلفية بقت متدرجة زي الأذكار في الفاتح والداكن، والكروت بقت بتبان أوضح فوقها. شاشة البداية المكررة اتشالت، والتنقل بين التابات والرجوع للتطبيق بقوا أنعم.",
