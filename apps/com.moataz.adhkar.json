@@ -2,13 +2,13 @@
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
  "versionName": "2.75",
- "versionCode": 326,
+ "versionCode": 327,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@b8ef44c749d201b050a826f576cc7ace971b9843/adhkar-2.75-326-c08b78c6.apk",
- "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.75-326/adhkar-2.75-326-c08b78c6.apk",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@e904119de0293cc8c9bb38ccfb54c37f1877a2f9/adhkar-2.75-327-4cf47b27.apk",
+ "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.75-327/adhkar-2.75-327-4cf47b27.apk",
  "apkSize": 9735403,
- "sha256": "eee08fdd3fad3d42a266e4408a3b51d479874b1f9e18d73e69a79ef5c69596ed",
- "changelog": "التحديث بقى يكمّل التحميل من مكان ما وقف لو النت قطع، ويحاول تاني لوحده بدل ما يفشل. وكمان وضع عدم الإزعاج اتشال خالص.",
+ "sha256": "21701c32bf1dd4494d19967255fedcc8016933090b7fdef5a71c955b19f25ef2",
+ "changelog": "التحديث بقى يجرّب رابط تاني لو الرابط الأساسي وقع، وبقى يجيب التحديث من المصدر الأساسي الأول فمش هيتأخر عنك.",
  "notes": [
   "لو التحميل وقف في النص، مش هيبدأ من الأول تاني - بيكمّل من نفس المكان.",
   "لو الاتصال قطع، بيعيد المحاولة لوحده ثلاث مرات قبل ما يقول إنه فشل."
