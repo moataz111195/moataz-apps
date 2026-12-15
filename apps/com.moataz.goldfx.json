@@ -1,12 +1,12 @@
 {
   "package": "com.moataz.goldfx",
   "name": "Ibreez",
-  "versionName": "6.3",
-  "versionCode": 54,
+  "versionName": "6.4",
+  "versionCode": 55,
   "minAndroid": "7.0 (API 24)",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/Moataz111195/moataz-apps@153c2853bfaa261b21b0c65a8963875af3ca3d96/3-ibreez-v6.3.apk",
-  "apkMirror": "https://github.com/Moataz111195/moataz-apps/releases/download/ibreez-v6.3/ibreez-v6.3.apk",
-  "sha256": "19e28157b8da5e1d28d182cfafcc9b0fb37c189c72d4d858f1b63c6a65ee2402",
-  "changelog": "إصلاح التحديث من داخل التطبيق.",
-  "apkSize": 223087
+  "apkUrl": "https://github.com/Moataz111195/moataz-apps/releases/download/ibreez-v6.4/ibreez-v6.4.apk",
+  "apkMirror": "https://github.com/Moataz111195/moataz-apps/releases/download/ibreez-v6.4/ibreez-v6.4.apk",
+  "sha256": "361213c17e9d9bdd56e8a312b65cb3f3279fcbe9fd1e7908f07831f00160fadb",
+  "changelog": "تحديث المظهر: نفس شكل تطبيق الأذكار (الألوان، الخطوط، الكروت، شريط التنقل السفلي).",
+  "apkSize": 218772
 }
