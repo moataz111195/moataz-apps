@@ -1,15 +1,18 @@
 {
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
- "versionName": "2.75",
- "versionCode": 325,
+ "versionName": "2.74",
+ "versionCode": 324,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.75/adhkar-2.75-bddc7605.apk",
- "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.75/adhkar-2.75-bddc7605.apk",
- "apkSize": 9735403,
- "sha256": "b693c3c137a21f54509ead5f0f9139bf188b5cd77f047ac30852852159de6657",
- "changelog": "وضع عدم الإزعاج اتشال خالص: التطبيق مابقاش يلمس إشعارات الموبايل، والسطر اللي كان في الإعدادات بيتشال. باقي التطبيق زي ما هو.",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@f433d8d2c85997038a121f819cee31374e829c28/adhkar-2.74-984122f6.apk",
+ "apkMirror": "https://raw.githubusercontent.com/moataz111195/moataz-apps/f433d8d2c85997038a121f819cee31374e829c28/adhkar-2.74-984122f6.apk",
+ "apkSize": 9735424,
+ "sha256": "d1d4a93421004a2bda1261901510fc8959a26bec4234177f7d93e0dc9f54dc9f",
+ "changelog": "صوت الأذان بقى على المستوى اللي انت ظابطه، ومش بيرفع نفسه لوحده. باقي التطبيق زي ما هو.",
  "notes": [
-  "مفيش أي طلب صلاحية للتحكم في الإشعارات، ومفيش حاجة في الإعدادات بتوديك لإعدادات عدم الإزعاج."
+  "قايمة السور وقايمة الاستماع وقايمة الأقسام كلهم بقوا بيعيدوا استخدام الصفوف، فالتمرير مابقاش بيهنّج على الأجهزة الأضعف.",
+  "لو وقفت تحميل سورة في النص، دوس عليها تاني وهتكمّل من نفس البايت بدل ما تبدأ من الأول.",
+  "«استئناف الكل» بيكمّل كل السور الناقصة مرة واحدة، وبيبان بس لما يبقى فيه حاجة نكمّلها.",
+  "لو الشبكة قطعت، التحميل بيحاول تاني مرتين لوحده وبعدها الصف بيقول إنه ينفع يكمّل."
  ]
 }
