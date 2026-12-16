@@ -2,15 +2,16 @@
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
  "versionName": "2.75",
- "versionCode": 328,
+ "versionCode": 329,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@45b206db6c0a7e6da91e66ca43308c25e54b945e/adhkar-2.75-328-b8ce360a.apk",
- "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.75-328/adhkar-2.75-328-b8ce360a.apk",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@5a6665d94280433c57a1af699233afadaef31d0a/adhkar-2.75-329-3c61070a.apk",
+ "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.75-329/adhkar-2.75-329-3c61070a.apk",
  "apkSize": 9735403,
- "sha256": "b8e3f091cfdb6d0a6f3c911e783828f6c55c6e6b9a34a90f31d2c2839f8cce4e",
- "changelog": "إصلاح: لو حصل خطأ داخلي وإنت بتحمّل التحديث، التطبيق بقى يقولك إيه المشكلة بدل ما يقفل.",
+ "sha256": "8e0c78dbabcf086412825354b397e59e4103b6caaf6d96af7945f738ab9c9530",
+ "changelog": "دعاء اليوم بقى يوصلك لوحده الساعة ٩ الصبح من غير ما تظبط حاجة، وتقدر تغيّر الوقت أو تقفله من الإعدادات.",
  "notes": [
-  "التحميل بيكمّل من مكان ما وقف، وبيجرّب رابط احتياطي لو الرابط الأساسي وقع.",
-  "لو حصل خطأ داخلي، هيظهرلك كلام بيقول إيه المشكلة بدل ما التطبيق يقفل."
+  "دعاء اليوم شغّال افتراضيًا الساعة ٩ صباحًا، وتقدر تغيّر الوقت أو تقفله من كارت «دعاء اليوم» في الإعدادات.",
+  "رسالة الخطأ الداخلي بقت تظهر بالعربي بدل علامات الاستفهام.",
+  "شيلنا إذن ومستقبِل مش مستخدمين من التطبيق."
  ]
 }
