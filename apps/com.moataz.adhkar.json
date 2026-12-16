@@ -2,16 +2,16 @@
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
  "versionName": "2.75",
- "versionCode": 329,
+ "versionCode": 330,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@5a6665d94280433c57a1af699233afadaef31d0a/adhkar-2.75-329-3c61070a.apk",
- "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.75-329/adhkar-2.75-329-3c61070a.apk",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@cbc606adfcbc9fee8e090ccb109da415ca29b00f/adhkar-2.75-330-559f7918.apk",
+ "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.75-330/adhkar-2.75-330-559f7918.apk",
  "apkSize": 9735403,
- "sha256": "8e0c78dbabcf086412825354b397e59e4103b6caaf6d96af7945f738ab9c9530",
- "changelog": "دعاء اليوم بقى يوصلك لوحده الساعة ٩ الصبح من غير ما تظبط حاجة، وتقدر تغيّر الوقت أو تقفله من الإعدادات.",
+ "sha256": "5c45a736343e6e0f80f9c4534a6572385d004d3400ca12aa8ef7a373b3154c42",
+ "changelog": "دعاء اليوم بقى ييجي ٨ مرات في اليوم، كل ساعتين من ٨ الصبح لـ ١٠ بالليل، وكل مرة بدعاء مختلف. زرار واحد في الإعدادات يشغّله أو يقفله.",
  "notes": [
-  "دعاء اليوم شغّال افتراضيًا الساعة ٩ صباحًا، وتقدر تغيّر الوقت أو تقفله من كارت «دعاء اليوم» في الإعدادات.",
-  "رسالة الخطأ الداخلي بقت تظهر بالعربي بدل علامات الاستفهام.",
-  "شيلنا إذن ومستقبِل مش مستخدمين من التطبيق."
+  "دعاء اليوم شغّال افتراضيًا: ٨ مرات في اليوم من ٨ الصبح لـ ١٠ بالليل، وكل مرة بدعاء مختلف.",
+  "كارت «دعاء اليوم» فيه زرار واحد بس: شغّال أو مقفول. مفيش اختيار وقت.",
+  "شيلنا إذن ومستقبِل مش مستخدمين من التطبيق، ورسالة الخطأ الداخلي بقت بالعربي."
  ]
 }
