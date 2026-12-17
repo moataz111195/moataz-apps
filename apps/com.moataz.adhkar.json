@@ -5,7 +5,7 @@
  "versionCode": 332,
  "minAndroid": "7.0 (API 24)",
  "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@36e8c29e8ba12e6fb32480d8f9b4d6a171656e1b/adhkar-2.77-332-81a3e8d0.apk",
- "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.75-330/adhkar-2.75-330-559f7918.apk",
+ "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/adhkar-v2.77-332/adhkar-2.77-332-81a3e8d0.apk",
  "apkSize": 9735403,
  "sha256": "e1818a2fd5e700cad1cc2f06f27375d43313a40c28bec7f600c54132e857a7d0",
  "changelog": "الأذان بقى على صوت الميديا، وأزرار الصوت بتتحكم فيه\nسحب الإشعار بيوقف الأذان\nزرار الباور بيوقف الأذان\nكارت «هدوء» جديد: تسكّت الموبايل ١٥ أو ٣٠ أو ٦٠ دقيقة وبعدها يرجع لوحده",
