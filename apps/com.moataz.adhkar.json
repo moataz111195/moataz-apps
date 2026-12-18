@@ -4,12 +4,13 @@
  "versionName": "2.83",
  "versionCode": 338,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@e047e6d4dad2679210712ef13ef25e0d821c5c28/adhkar-2.83-338-41ff2ee4.apk",
- "apkMirror": "https://raw.githubusercontent.com/moataz111195/moataz-apps/e047e6d4dad2679210712ef13ef25e0d821c5c28/adhkar-2.83-338-41ff2ee4.apk",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@360fed777f550d5a72b253db18f93747367a7ab2/adhkar-2.83-338-seq-e6be59f3.apk",
+ "apkMirror": "https://raw.githubusercontent.com/moataz111195/moataz-apps/360fed777f550d5a72b253db18f93747367a7ab2/adhkar-2.83-338-seq-e6be59f3.apk",
  "apkSize": 9739499,
- "sha256": "41ff2ee401ccee0f2ff0a28d0f0acfd752694222b86212ea14ad65a32d6cd7cd",
- "changelog": "شيلنا كارت «هدوء» خلاص",
+ "sha256": "e6be59f3d7dc7bf51dc51ecbc3709012c6924b3b4618e0023ddc90d6997177c3",
+ "changelog": "شيلنا كارت «هدوء» خلاص\nكارت الصلاة القادمة فيه دلوقتي خط للصلوات الخمسة، وعلامة بتوريك إنت فين في الصلاة الحالية",
  "notes": [
-  "شيلنا كارت «هدوء» خلاص"
+  "شيلنا كارت «هدوء» خلاص",
+  "كارت الصلاة القادمة فيه دلوقتي خط للصلوات الخمسة، وعلامة بتوريك إنت فين في الصلاة الحالية"
  ]
 }
