@@ -1,16 +1,17 @@
 {
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
- "versionName": "2.83",
- "versionCode": 338,
+ "versionName": "2.84",
+ "versionCode": 339,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@360fed777f550d5a72b253db18f93747367a7ab2/adhkar-2.83-338-seq-e6be59f3.apk",
- "apkMirror": "https://raw.githubusercontent.com/moataz111195/moataz-apps/360fed777f550d5a72b253db18f93747367a7ab2/adhkar-2.83-338-seq-e6be59f3.apk",
- "apkSize": 9739499,
- "sha256": "e6be59f3d7dc7bf51dc51ecbc3709012c6924b3b4618e0023ddc90d6997177c3",
- "changelog": "شيلنا كارت «هدوء» خلاص\nكارت الصلاة القادمة فيه دلوقتي خط للصلوات الخمسة، وعلامة بتوريك إنت فين في الصلاة الحالية",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@7af81f1cb389359d6b104bb4f2efd4f8e54f7d5a/adhkar-2.84-339-b270b247.apk",
+ "apkMirror": "https://raw.githubusercontent.com/moataz111195/moataz-apps/7af81f1cb389359d6b104bb4f2efd4f8e54f7d5a/adhkar-2.84-339-b270b247.apk",
+ "apkSize": 9743664,
+ "sha256": "b847c09188afce35f3bbe24e374b6ef7198261380419b41761929ceed45a8792",
+ "changelog": "بطاقات أذكار جاهزة للمشاركة كصور\nاختيار الذكر من قائمة الأسماء، والسحب بين البطاقات\nمقاسين للبطاقة: مربع وطولي",
  "notes": [
-  "شيلنا كارت «هدوء» خلاص",
-  "كارت الصلاة القادمة فيه دلوقتي خط للصلوات الخمسة، وعلامة بتوريك إنت فين في الصلاة الحالية"
+  "بطاقات أذكار جاهزة للمشاركة كصور",
+  "اختيار الذكر من قائمة الأسماء، والسحب بين البطاقات",
+  "مقاسين للبطاقة: مربع وطولي"
  ]
 }
