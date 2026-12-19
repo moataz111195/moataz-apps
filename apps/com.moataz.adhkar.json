@@ -1,17 +1,16 @@
 {
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
- "versionName": "2.84",
- "versionCode": 339,
+ "versionName": "2.85",
+ "versionCode": 340,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@7af81f1cb389359d6b104bb4f2efd4f8e54f7d5a/adhkar-2.84-339-b270b247.apk",
- "apkMirror": "https://raw.githubusercontent.com/moataz111195/moataz-apps/7af81f1cb389359d6b104bb4f2efd4f8e54f7d5a/adhkar-2.84-339-b270b247.apk",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@7e80727efdaaec9b3fc5c3e9a34080070775a36f/adhkar-2.85-340-b441bc8c.apk",
+ "apkMirror": "https://raw.githubusercontent.com/moataz111195/moataz-apps/7e80727efdaaec9b3fc5c3e9a34080070775a36f/adhkar-2.85-340-b441bc8c.apk",
  "apkSize": 9743664,
- "sha256": "b847c09188afce35f3bbe24e374b6ef7198261380419b41761929ceed45a8792",
- "changelog": "بطاقات أذكار جاهزة للمشاركة كصور\nاختيار الذكر من قائمة الأسماء، والسحب بين البطاقات\nمقاسين للبطاقة: مربع وطولي",
+ "sha256": "cbf9ee84a43056cc7776b6c4dd684ba65a2888457aa8a21525b5ac47047ccb90",
+ "changelog": "إصلاح مشكلة في بطاقات المشاركة كانت بتوقف التطبيق لو قلّبت في بطاقات كتير\nتحسين استجابة بطاقات المشاركة",
  "notes": [
-  "بطاقات أذكار جاهزة للمشاركة كصور",
-  "اختيار الذكر من قائمة الأسماء، والسحب بين البطاقات",
-  "مقاسين للبطاقة: مربع وطولي"
+  "إصلاح مشكلة في بطاقات المشاركة كانت بتوقف التطبيق لو قلّبت في بطاقات كتير",
+  "تحسين استجابة بطاقات المشاركة"
  ]
 }
