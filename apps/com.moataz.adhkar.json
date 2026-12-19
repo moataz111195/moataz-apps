@@ -2,14 +2,14 @@
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
  "versionName": "2.89",
- "versionCode": 348,
+ "versionCode": 349,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@089f74a41a4988f1c32f7094aa8211c273479e39/adhkar-2.89-348-signed-f2841420.apk",
- "apkMirror": "https://raw.githubusercontent.com/moataz111195/moataz-apps/089f74a41a4988f1c32f7094aa8211c273479e39/adhkar-2.89-348-signed-f2841420.apk",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@19acd8c82ca0f39074342a864fca014482a70494/adhkar-2.89-349-signed-8c7cf92a.apk",
+ "apkMirror": "https://raw.githubusercontent.com/moataz111195/moataz-apps/19acd8c82ca0f39074342a864fca014482a70494/adhkar-2.89-349-signed-8c7cf92a.apk",
  "apkSize": 9743664,
- "sha256": "c0c64b45a7ca574d55fe6d2454dce24e00521aa4a157acfbdb93b37f7cd7bdf1",
- "changelog": "إصلاح استهلاك البطارية: التطبيق مبقاش بيحدّث الشاشة وهو في الخلفية",
+ "sha256": "25eebd0d717d8fa203a85a5af475c2669f36479d97f8ce52eac7fb5f91dcf4f0",
+ "changelog": "إصلاح العداد والشرايط: بيرجعوا يتحركوا كل ثانية على الرئيسية، والشغل في الخلفية واقف",
  "notes": [
-  "إصلاح استهلاك البطارية: التطبيق مبقاش بيحدّث الشاشة وهو في الخلفية"
+  "إصلاح العداد والشرايط: بيرجعوا يتحركوا كل ثانية على الرئيسية، والشغل في الخلفية واقف"
  ]
 }
