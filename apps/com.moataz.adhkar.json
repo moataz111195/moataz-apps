@@ -2,17 +2,14 @@
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
  "versionName": "2.89",
- "versionCode": 347,
+ "versionCode": 353,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@b1664cdfde0ee136365f1691ad49915c84f48f58/adhkar-2.92-347-signed-4b934c83.apk",
- "apkMirror": "https://raw.githubusercontent.com/moataz111195/moataz-apps/b1664cdfde0ee136365f1691ad49915c84f48f58/adhkar-2.92-347-signed-4b934c83.apk",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@74ddecffa1b003459d86ef706906e86237dea894/adhkar-2.89-353-signed-80a53050.apk",
+ "apkMirror": "https://raw.githubusercontent.com/moataz111195/moataz-apps/74ddecffa1b003459d86ef706906e86237dea894/adhkar-2.89-353-signed-80a53050.apk",
  "apkSize": 9743664,
- "sha256": "8f0348fe00e97eda20b895d9e503f95d31c560d426a8a915ed44bde0c0b38c4c",
- "changelog": "الأذان بيتظبط في وقته ومش بيتلغي لو فتحت التطبيق قبله بلحظة\nالعداد بقى بيمشي مع الوقت ومش بيقف\nشرايط الصلوات بتتحرك مع كل صلاة وتقفل لما وقتها يعدي\nزرار البطارية بقى بيفتح إذن التطبيق نفسه",
+ "sha256": "93c28da3c24556c74b48a1c4cc85c81d98a6ff14c52d93852dc3338f7fa2fb6b",
+ "changelog": "الأذان على صوت الميديا زي ما هو، والإشعار زي ما هو، وشرايط الصلوات بقت تتحرك مع كل صلاة",
  "notes": [
-  "الأذان بيتظبط في وقته ومش بيتلغي لو فتحت التطبيق قبله بلحظة",
-  "العداد بقى بيمشي مع الوقت ومش بيقف",
-  "شرايط الصلوات بتتحرك مع كل صلاة وتقفل لما وقتها يعدي",
-  "زرار البطارية بقى بيفتح إذن التطبيق نفسه"
+  "الأذان على صوت الميديا زي ما هو، والإشعار زي ما هو، وشرايط الصلوات بقت تتحرك مع كل صلاة"
  ]
 }
