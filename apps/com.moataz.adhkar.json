@@ -1,16 +1,18 @@
 {
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
- "versionName": "2.85",
- "versionCode": 340,
+ "versionName": "2.89",
+ "versionCode": 347,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@7e80727efdaaec9b3fc5c3e9a34080070775a36f/adhkar-2.85-340-b441bc8c.apk",
- "apkMirror": "https://raw.githubusercontent.com/moataz111195/moataz-apps/7e80727efdaaec9b3fc5c3e9a34080070775a36f/adhkar-2.85-340-b441bc8c.apk",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@fcdca520c4d0288e84f8a883a144cee0f5f55e82/adhkar-2.92-347-signed-4b934c83.apk",
+ "apkMirror": "https://raw.githubusercontent.com/moataz111195/moataz-apps/fcdca520c4d0288e84f8a883a144cee0f5f55e82/adhkar-2.92-347-signed-4b934c83.apk",
  "apkSize": 9743664,
- "sha256": "cbf9ee84a43056cc7776b6c4dd684ba65a2888457aa8a21525b5ac47047ccb90",
- "changelog": "إصلاح مشكلة في بطاقات المشاركة كانت بتوقف التطبيق لو قلّبت في بطاقات كتير\nتحسين استجابة بطاقات المشاركة",
+ "sha256": "8f0348fe00e97eda20b895d9e503f95d31c560d426a8a915ed44bde0c0b38c4c",
+ "changelog": "الأذان بيتظبط في وقته ومش بيتلغي لو فتحت التطبيق قبله بلحظة\nالعداد بقى بيمشي مع الوقت ومش بيقف\nشرايط الصلوات بتتحرك مع كل صلاة وتقفل لما وقتها يعدي\nزرار البطارية بقى بيفتح إذن التطبيق نفسه",
  "notes": [
-  "إصلاح مشكلة في بطاقات المشاركة كانت بتوقف التطبيق لو قلّبت في بطاقات كتير",
-  "تحسين استجابة بطاقات المشاركة"
+  "الأذان بيتظبط في وقته ومش بيتلغي لو فتحت التطبيق قبله بلحظة",
+  "العداد بقى بيمشي مع الوقت ومش بيقف",
+  "شرايط الصلوات بتتحرك مع كل صلاة وتقفل لما وقتها يعدي",
+  "زرار البطارية بقى بيفتح إذن التطبيق نفسه"
  ]
 }
