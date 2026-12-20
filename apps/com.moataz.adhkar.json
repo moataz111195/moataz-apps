@@ -1,15 +1,18 @@
 {
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
- "versionName": "2.89",
- "versionCode": 353,
+ "versionName": "2.90",
+ "versionCode": 355,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@74ddecffa1b003459d86ef706906e86237dea894/adhkar-2.89-353-signed-80a53050.apk",
- "apkMirror": "https://raw.githubusercontent.com/moataz111195/moataz-apps/74ddecffa1b003459d86ef706906e86237dea894/adhkar-2.89-353-signed-80a53050.apk",
- "apkSize": 9743664,
- "sha256": "93c28da3c24556c74b48a1c4cc85c81d98a6ff14c52d93852dc3338f7fa2fb6b",
- "changelog": "الأذان على صوت الميديا زي ما هو، والإشعار زي ما هو، وشرايط الصلوات بقت تتحرك مع كل صلاة",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@130c23a2c3709186dfc2dd17d406b908ec9ffb3c/adhkar-2.90-355-signed-0ccac54e.apk",
+ "apkMirror": "https://raw.githubusercontent.com/moataz111195/moataz-apps/130c23a2c3709186dfc2dd17d406b908ec9ffb3c/adhkar-2.90-355-signed-0ccac54e.apk",
+ "apkSize": 9747760,
+ "sha256": "f7ea308f07e65929763b41c05468ad74395821517346a90dd5ddd58c7360b177",
+ "changelog": "كل الإشعارات بقت تظهر على شاشة القفل بنصها: الأدعية، أذكار الصباح والمساء، الصلاة على النبي ﷺ، وتنبيه الأذان.\nزرار «شارك التطبيق» جديد في كارت «Crafted by معتز».\nخيار في الإعدادات: «إظهار الإشعار على شاشة القفل» تحت الإشعار الدائم بالصلاة القادمة.\nإصلاح: الإشعار الدائم مكانش بيظهر على شاشة القفل.",
  "notes": [
-  "الأذان على صوت الميديا زي ما هو، والإشعار زي ما هو، وشرايط الصلوات بقت تتحرك مع كل صلاة"
+  "كل الإشعارات بقت تظهر على شاشة القفل بنصها: الأدعية، أذكار الصباح والمساء، الصلاة على النبي ﷺ، وتنبيه الأذان.",
+  "زرار «شارك التطبيق» جديد في كارت «Crafted by معتز».",
+  "خيار في الإعدادات: «إظهار الإشعار على شاشة القفل» تحت الإشعار الدائم بالصلاة القادمة.",
+  "إصلاح: الإشعار الدائم مكانش بيظهر على شاشة القفل."
  ]
 }
