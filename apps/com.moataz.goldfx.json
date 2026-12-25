@@ -1,18 +1,12 @@
 {
- "package": "com.moataz.goldfx",
- "name": "Ibreez",
- "versionName": "7.0",
- "versionCode": 70,
- "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@63381d2176dcf8477d97394c406066eda759f20a/ibreez-7.0-6ba6076a.apk",
- "apkMirror": "https://raw.githubusercontent.com/moataz111195/moataz-apps/63381d2176dcf8477d97394c406066eda759f20a/ibreez-7.0-6ba6076a.apk",
- "sha256": "84f6d685d0bdb81928b452c6577af629087d24cdd56600b0b4ad4c44227b8a91",
- "changelog": "التطبيق بقى native بالكامل من غير WebView.\nالشكل بقى زي الأذكار: خلفية متدرجة وكروت زجاجية في الفاتح والداكن.\nالإعدادات بقت تاب لوحدها تحت بدل الدرج.\nلوجوهات البنوك بقت الأصلية، وخانة المبلغ والأسعار مش بتتقص.",
- "notes": [
-  "التطبيق بقى native بالكامل من غير WebView.",
-  "الشكل بقى زي الأذكار: خلفية متدرجة وكروت زجاجية في الفاتح والداكن.",
-  "الإعدادات بقت تاب لوحدها تحت بدل الدرج.",
-  "لوجوهات البنوك بقت الأصلية، وخانة المبلغ والأسعار مش بتتقص."
- ],
- "apkSize": 754161
+  "package": "com.moataz.goldfx",
+  "name": "Ibreez",
+  "versionName": "6.9",
+  "versionCode": 60,
+  "minAndroid": "7.0 (API 24)",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@2f5841d/ibreez-6.9-19c75de0.apk",
+  "apkMirror": "https://github.com/moataz111195/moataz-apps/releases/download/ibreez-v6.9/ibreez-6.9-19c75de0.apk",
+  "sha256": "ddbdd8b2d84c0c542d1ef200949521d222e46f4832fac7e69026c37ff33623db",
+  "changelog": "الخلفية بقت متدرجة زي الأذكار في الفاتح والداكن، والكروت بقت بتبان أوضح فوقها. شاشة البداية المكررة اتشالت، والتنقل بين التابات والرجوع للتطبيق بقوا أنعم.",
+  "apkSize": 222862
 }
