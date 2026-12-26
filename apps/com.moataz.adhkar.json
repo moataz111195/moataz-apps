@@ -1,18 +1,17 @@
 {
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
- "versionName": "2.91",
- "versionCode": 356,
+ "versionName": "2.92",
+ "versionCode": 357,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@9b169c5eb2137c00199e698ff2d134f48c810184/adhkar-2.91-356-signed-5f5b373a.apk",
- "apkMirror": "https://raw.githubusercontent.com/moataz111195/moataz-apps/9b169c5eb2137c00199e698ff2d134f48c810184/adhkar-2.91-356-signed-5f5b373a.apk",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@b71f1aa41601d7e7e0e458998219882638e60204/adhkar-2.92-357-signed-4034b404.apk",
+ "apkMirror": "https://raw.githubusercontent.com/moataz111195/moataz-apps/b71f1aa41601d7e7e0e458998219882638e60204/adhkar-2.92-357-signed-4034b404.apk",
  "apkSize": 9747760,
- "sha256": "51af84dcedce479bd01840dc7d4a9c23475e321dcfec4543a3ec41ace400bce2",
- "changelog": "زرار المشاركة بقى يبعت صفحة الإصدارات بدل لينك APK مباشر\nشيلنا الاعتماد على نسخة 2.89 القديمة\nإصلاح تعليق الواجهة وقت الضغط\nإشعار حالة القرآن بقى بيظهر على شاشة القفل",
+ "sha256": "8073c4d63b47c3e5bad05e5a4d924e7bec16a14acbde93d6a6b21c0d537942c9",
+ "changelog": "إشعار الأذان بقى يتشال بالسحب، ولو شلته الأذان بيقف.\nلو سيبته، الأذان بيكمل والإشعار بيختفي لوحده لما يخلص.\nإشعار «الصلاة القادمة» زي ما هو.",
  "notes": [
-  "زرار المشاركة بقى يبعت صفحة الإصدارات بدل لينك APK مباشر",
-  "شيلنا الاعتماد على نسخة 2.89 القديمة",
-  "إصلاح تعليق الواجهة وقت الضغط",
-  "إشعار حالة القرآن بقى بيظهر على شاشة القفل"
+  "إشعار الأذان بقى يتشال بالسحب، ولو شلته الأذان بيقف.",
+  "لو سيبته، الأذان بيكمل والإشعار بيختفي لوحده لما يخلص.",
+  "إشعار «الصلاة القادمة» زي ما هو."
  ]
 }
