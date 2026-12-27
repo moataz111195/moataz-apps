@@ -2,16 +2,16 @@
  "package": "com.moataz.adhkar",
  "name": "Adhkar",
  "versionName": "2.92",
- "versionCode": 357,
+ "versionCode": 358,
  "minAndroid": "7.0 (API 24)",
- "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@54e03a767fa5ea2c234f88c8755ceecd23904f95/adhkar-2.92-357-hapticfix-signed-22cb68d8.apk",
- "apkMirror": "https://raw.githubusercontent.com/moataz111195/moataz-apps/54e03a767fa5ea2c234f88c8755ceecd23904f95/adhkar-2.92-357-hapticfix-signed-22cb68d8.apk",
+ "apkUrl": "https://cdn.jsdelivr.net/gh/moataz111195/moataz-apps@c28d02656fb5e214a3d3e53de2d05638f3d0606a/adhkar-2.92-358-signed-c6ab6c2e.apk",
+ "apkMirror": "https://raw.githubusercontent.com/moataz111195/moataz-apps/c28d02656fb5e214a3d3e53de2d05638f3d0606a/adhkar-2.92-358-signed-c6ab6c2e.apk",
  "apkSize": 10265655,
- "sha256": "6059ee6e71ff6519736dadaeb5e957cf7603b05818a58bcfce633646012c8ded",
- "changelog": "إصلاح المشكلة اللي كانت بتخلي التطبيق ميفتحش بعد التحديث اللي فات.\nهزة خفيفة مع كل ضغطة في التطبيق.\nشريط التشغيل اللي تحت بقى شكله زي كارت الاستماع.",
+ "sha256": "f592323b37a819cd23d0d542aa01517abc090595a6944eed8bec9c2aa94ee39d",
+ "changelog": "الخط الأحمر اللي كان بيظهر على الشاشة اتشال.\nزرار الكل/المحمّلة بقى بيوضح أي نص مختار.\nالخط على اللون الدهبي بقى مقروء في الفاتح والغامق.",
  "notes": [
-  "إصلاح المشكلة اللي كانت بتخلي التطبيق ميفتحش بعد التحديث اللي فات.",
-  "هزة خفيفة مع كل ضغطة في التطبيق.",
-  "شريط التشغيل اللي تحت بقى شكله زي كارت الاستماع."
+  "الخط الأحمر اللي كان بيظهر على الشاشة اتشال.",
+  "زرار الكل/المحمّلة بقى بيوضح أي نص مختار.",
+  "الخط على اللون الدهبي بقى مقروء في الفاتح والغامق."
  ]
 }
